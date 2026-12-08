@@ -1,0 +1,930 @@
+[
+ {
+  "id": "npc-dorjelang",
+  "names": {
+   "en": "Dorjelang",
+   "ko": "도제랑"
+  },
+  "origin": "hexia",
+  "join": "invited",
+  "birthday": "05-02",
+  "loves": [
+   {
+    "dish": "dish-caterpillar-fungus-herbal-remedy",
+    "en": "Caterpillar Fungus Herbal Remedy",
+    "src": [
+     "gamerant",
+     "calc"
+    ]
+   },
+   {
+    "en": "Cloudherder's Hatmaking Chest",
+    "src": [
+     "gamerant",
+     "calc"
+    ]
+   },
+   {
+    "dish": "dish-dreamy-shellfish-and-seafood-platter",
+    "en": "Dreamy Shellfish & Seafood Platter",
+    "src": [
+     "calc"
+    ]
+   }
+  ],
+  "likes": [
+   "Red",
+   "Orange",
+   "Romantic",
+   "Natural Fiber",
+   "Grilled Dish",
+   "Headwear"
+  ],
+  "dislikes": [
+   "Beetle",
+   "Metal"
+  ],
+  "roles": {
+   "en": "Hatmaker",
+   "ko": "모자 상인"
+  }
+ },
+ {
+  "id": "npc-elsasani",
+  "names": {
+   "en": "Elsasani",
+   "ko": "엘샤샤니"
+  },
+  "origin": null,
+  "join": "coordinator",
+  "birthday": "02-14",
+  "loves": [
+   {
+    "en": "Cosmic Watermelon Sorbet",
+    "src": [
+     "calc"
+    ]
+   },
+   {
+    "en": "Strawberry Starlight Tart",
+    "src": [
+     "calc"
+    ]
+   },
+   {
+    "dish": "dish-waffle-fruit-tea",
+    "en": "Waffle Fruit Tea",
+    "src": [
+     "calc"
+    ]
+   }
+  ],
+  "likes": [],
+  "dislikes": [],
+  "roles": {
+   "en": "Starsea Racer",
+   "ko": "별바다 레이서"
+  }
+ },
+ {
+  "id": "npc-frostia",
+  "names": {
+   "en": "Frostia"
+  },
+  "origin": "norvan",
+  "join": "invited",
+  "birthday": "09-09",
+  "loves": [
+   {
+    "en": "Realm of Stars Ballgown",
+    "src": [
+     "gamerant"
+    ]
+   },
+   {
+    "dish": "dish-glistening-fruit-pie",
+    "en": "Glistening Fruit Pie",
+    "src": [
+     "gamerant"
+    ]
+   },
+   {
+    "en": "Snowcone Plushie",
+    "src": [
+     "gamerant"
+    ]
+   },
+   {
+    "en": "Quill Pen & Astrology Book",
+    "src": [
+     "gamerant"
+    ]
+   },
+   {
+    "en": "Floral Melon Tea",
+    "src": [
+     "calc"
+    ]
+   },
+   {
+    "dish": "dish-four-seasons-soup",
+    "en": "Four Seasons Soup",
+    "src": [
+     "calc"
+    ]
+   },
+   {
+    "en": "Starfruit Celestial Punch",
+    "src": [
+     "calc"
+    ]
+   }
+  ],
+  "likes": [
+   "Butterfly",
+   "Bookshelf",
+   "Desk",
+   "Purple"
+  ],
+  "dislikes": [
+   "Shore-Dweller",
+   "Pineapple"
+  ],
+  "roles": {
+   "en": "Mystic Scholar",
+   "ko": "신비학자"
+  }
+ },
+ {
+  "id": "npc-glenn",
+  "names": {
+   "en": "Glenn",
+   "ko": "글렌"
+  },
+  "origin": null,
+  "join": "coordinator",
+  "birthday": "05-01",
+  "loves": [
+   {
+    "en": "Country Style Congee",
+    "src": [
+     "calc"
+    ]
+   },
+   {
+    "en": "Sunlit Tomato Harvest Soup",
+    "src": [
+     "calc"
+    ]
+   }
+  ],
+  "likes": [],
+  "dislikes": [],
+  "roles": {
+   "en": "Shopkeeper",
+   "ko": "상점 주인"
+  }
+ },
+ {
+  "id": "npc-harpeno",
+  "names": {
+   "en": "Harpeno",
+   "ko": "하페노"
+  },
+  "origin": "taffeh",
+  "join": "invited",
+  "birthday": "12-07",
+  "loves": [
+   {
+    "en": "Harborlight Charging Bookcase",
+    "src": [
+     "gamerant",
+     "calc"
+    ]
+   },
+   {
+    "dish": "dish-carapulcra-stew",
+    "en": "Carapulcra Stew",
+    "src": [
+     "gamerant",
+     "calc"
+    ]
+   },
+   {
+    "en": "Harborlight Signal Mood Light",
+    "src": [
+     "gamerant",
+     "calc"
+    ]
+   },
+   {
+    "en": "EV Charging Station",
+    "src": [
+     "gamerant"
+    ]
+   },
+   {
+    "dish": "dish-fried-fish-and-tomato-pizza",
+    "en": "Fried Fish & Tomato Pizza",
+    "src": [
+     "calc"
+    ]
+   }
+  ],
+  "likes": [
+   "Stew",
+   "Wood",
+   "Glasses",
+   "Multicolored"
+  ],
+  "dislikes": [
+   "Laptop",
+   "Glass"
+  ],
+  "roles": {
+   "en": "Starsea Patrol Officer",
+   "ko": "별바다 순찰대원"
+  }
+ },
+ {
+  "id": "npc-heyu",
+  "names": {
+   "en": "Heyu",
+   "ko": "하옥"
+  },
+  "origin": "hexia",
+  "join": "seasonal",
+  "birthday": "02-15",
+  "loves": [
+   {
+    "en": "Crane of Longevity Calligraphy Set",
+    "src": [
+     "gamerant"
+    ]
+   },
+   {
+    "dish": "dish-di-san-xian",
+    "en": "Di San Xian",
+    "src": [
+     "gamerant"
+    ]
+   },
+   {
+    "en": "Leisurely Pause Tea Stove",
+    "src": [
+     "gamerant"
+    ]
+   },
+   {
+    "en": "Welcoming Pine Seed",
+    "src": [
+     "gamerant"
+    ]
+   },
+   {
+    "en": "Bamboo & Mushroom Morning Congee",
+    "src": [
+     "calc"
+    ]
+   },
+   {
+    "dish": "dish-mushroom-and-fish-broth",
+    "en": "Mushroom & Fish Broth",
+    "src": [
+     "calc"
+    ]
+   }
+  ],
+  "likes": [
+   "White",
+   "Black",
+   "Dessert",
+   "Bathtub",
+   "Water Feature"
+  ],
+  "dislikes": [
+   "Contains Fish",
+   "Contains Seafood"
+  ],
+  "roles": {
+   "en": "Hot Spring Innkeeper",
+   "ko": "온천 여관 주인"
+  }
+ },
+ {
+  "id": "npc-isaki",
+  "names": {
+   "en": "Isaki",
+   "ko": "이사키"
+  },
+  "origin": "hexia",
+  "join": "invited",
+  "birthday": "07-22",
+  "loves": [
+   {
+    "dish": "dish-kabuto-rice-bun",
+    "en": "Kabuto Rice Bun",
+    "src": [
+     "gamerant",
+     "calc"
+    ]
+   },
+   {
+    "en": "Golden Daikabutomaru Statue",
+    "src": [
+     "gamerant",
+     "calc"
+    ]
+   },
+   {
+    "en": "Kabuto Beetle",
+    "src": [
+     "gamerant",
+     "calc"
+    ]
+   },
+   {
+    "en": "Rustic Dog House",
+    "src": [
+     "gamerant"
+    ]
+   }
+  ],
+  "likes": [
+   "Beetle",
+   "Yellow",
+   "Street Decor",
+   "Wood",
+   "Sporty"
+  ],
+  "dislikes": [
+   "Fish",
+   "Classic"
+  ],
+  "roles": {
+   "en": "Battle Beetle Trainer",
+   "ko": "곤충 조련사"
+  }
+ },
+ {
+  "id": "npc-manna",
+  "names": {
+   "en": "Manna",
+   "ko": "만만"
+  },
+  "origin": "hexia",
+  "join": "invited",
+  "birthday": "02-22",
+  "loves": [
+   {
+    "en": "Peach Grove Master Wooden Dummy",
+    "src": [
+     "gamerant"
+    ]
+   },
+   {
+    "en": "Peach Grove Master Plum Blossom Poles",
+    "src": [
+     "gamerant"
+    ]
+   },
+   {
+    "en": "Professional Projector",
+    "src": [
+     "gamerant"
+    ]
+   },
+   {
+    "dish": "dish-fried-fish-and-tomato-pizza",
+    "en": "Fried Fish & Tomato Pizza",
+    "src": [
+     "calc"
+    ]
+   },
+   {
+    "en": "Glazed Eggplant & Chili Grill",
+    "src": [
+     "calc"
+    ]
+   }
+  ],
+  "likes": [
+   "Black",
+   "White",
+   "Contains Flowers",
+   "Slippers"
+  ],
+  "dislikes": [
+   "Cream Recycling Bin",
+   "Pepper"
+  ],
+  "roles": {
+   "en": "Action Actor",
+   "ko": "액션 배우"
+  }
+ },
+ {
+  "id": "npc-medowlyn",
+  "names": {
+   "en": "Medowlyn",
+   "ko": "메돌린"
+  },
+  "origin": "norvan",
+  "join": "seasonal",
+  "birthday": "07-05",
+  "loves": [
+   {
+    "dish": "dish-cloudlet-cookies",
+    "en": "Cloudlet Cookies",
+    "src": [
+     "gamerant"
+    ]
+   },
+   {
+    "en": "Fluffy Clouds Plushie",
+    "src": [
+     "gamerant"
+    ]
+   },
+   {
+    "en": "Sleepymoon Nightgown",
+    "src": [
+     "gamerant"
+    ]
+   },
+   {
+    "en": "Wildgrass",
+    "src": [
+     "gamerant"
+    ]
+   },
+   {
+    "en": "Strawberry Starlight Tart",
+    "src": [
+     "calc"
+    ]
+   },
+   {
+    "dish": "dish-waffle-fruit-tea",
+    "en": "Waffle Fruit Tea",
+    "src": [
+     "calc"
+    ]
+   },
+   {
+    "en": "Cloudwool Cushion",
+    "src": [
+     "calc"
+    ]
+   }
+  ],
+  "likes": [
+   "Plushie",
+   "Blue",
+   "Dress",
+   "White",
+   "Flower",
+   "Contains Tomato"
+  ],
+  "dislikes": [
+   "Metal",
+   "Shore-Dweller",
+   "Contains Seafood"
+  ],
+  "roles": {
+   "en": "Plushie Designer",
+   "ko": "인형 디자이너"
+  }
+ },
+ {
+  "id": "npc-mobai",
+  "names": {
+   "en": "Mobai",
+   "ko": "모바이"
+  },
+  "origin": null,
+  "join": "coordinator",
+  "birthday": "02-19",
+  "loves": [
+   {
+    "dish": "dish-rainbow-fruit-rice-bowl",
+    "en": "Rainbow Fruit Rice Bowl",
+    "src": [
+     "calc"
+    ]
+   },
+   {
+    "dish": "dish-grain-porridge",
+    "en": "Grain Porridge",
+    "src": [
+     "calc"
+    ]
+   }
+  ],
+  "likes": [],
+  "dislikes": [],
+  "roles": {
+   "en": "Life Coordinator",
+   "ko": "생활 코디네이터"
+  }
+ },
+ {
+  "id": "npc-mors",
+  "names": {
+   "en": "Mors",
+   "ko": "모르스"
+  },
+  "origin": null,
+  "join": "coordinator",
+  "birthday": "12-08",
+  "loves": [
+   {
+    "en": "Crystal-Glazed Fish with Rice",
+    "src": [
+     "calc"
+    ]
+   },
+   {
+    "dish": "dish-seafood-congee",
+    "en": "Seafood Congee",
+    "src": [
+     "calc"
+    ]
+   },
+   {
+    "dish": "dish-sea-urchin-lobster-bisque",
+    "en": "Sea Urchin Lobster Bisque",
+    "src": [
+     "calc"
+    ]
+   }
+  ],
+  "likes": [],
+  "dislikes": [],
+  "roles": {
+   "en": "Curator of the Omni-Gallery",
+   "ko": "만물 갤러리 큐레이터"
+  }
+ },
+ {
+  "id": "npc-msafiri",
+  "names": {
+   "en": "Msafiri",
+   "ko": "사피르"
+  },
+  "origin": "taffeh",
+  "join": "invited",
+  "birthday": "08-08",
+  "loves": [
+   {
+    "en": "Yellowbloom Potted Cactus",
+    "src": [
+     "gamerant"
+    ]
+   },
+   {
+    "en": "Golden Savanna Tumbleweed",
+    "src": [
+     "gamerant"
+    ]
+   },
+   {
+    "en": "Sunny Orange Sneakers",
+    "src": [
+     "gamerant"
+    ]
+   },
+   {
+    "en": "Handmade Tabby Cat Plushie",
+    "src": [
+     "gamerant"
+    ]
+   },
+   {
+    "en": "Grainharvester's Haystacks",
+    "src": [
+     "gamerant"
+    ]
+   },
+   {
+    "en": "Tom Yum Soup",
+    "src": [
+     "calc"
+    ]
+   },
+   {
+    "en": "Spicy Potato & Cabbage Skillet",
+    "src": [
+     "calc"
+    ]
+   }
+  ],
+  "likes": [
+   "Brown",
+   "Grilled Dish",
+   "Natural Fiber"
+  ],
+  "dislikes": [
+   "Field & Orchard Salad",
+   "Drink",
+   "Bathtub"
+  ],
+  "roles": {
+   "en": "Adventure Guide",
+   "ko": "탐험 가이드"
+  }
+ },
+ {
+  "id": "npc-nerina",
+  "names": {
+   "en": "Nerina"
+  },
+  "origin": "pashah",
+  "join": "invited",
+  "birthday": "06-08",
+  "loves": [
+   {
+    "en": "Legato Concert Jacket",
+    "src": [
+     "gamerant"
+    ]
+   },
+   {
+    "en": "Bazaar Wind Chime",
+    "src": [
+     "gamerant"
+    ]
+   },
+   {
+    "en": "Tidal Melody Music Stand",
+    "src": [
+     "gamerant"
+    ]
+   },
+   {
+    "dish": "dish-tidal-wave-yogurt",
+    "en": "Tidal Wave Yogurt",
+    "src": [
+     "gamerant"
+    ]
+   },
+   {
+    "dish": "dish-blissful-floral-and-fruit-tea",
+    "en": "Blissful Floral & Fruit Tea",
+    "src": [
+     "calc"
+    ]
+   },
+   {
+    "en": "Stardust Blueberry Jam Toast",
+    "src": [
+     "calc"
+    ]
+   }
+  ],
+  "likes": [
+   "Bathtub",
+   "Blue",
+   "Shower",
+   "Artistic"
+  ],
+  "dislikes": [
+   "Pepper",
+   "Clock"
+  ],
+  "roles": {
+   "en": "Composer",
+   "ko": "작곡가"
+  }
+ },
+ {
+  "id": "npc-rebella",
+  "names": {
+   "en": "Rebella",
+   "ko": "리벨라"
+  },
+  "origin": "norvan",
+  "join": "seasonal",
+  "birthday": "02-09",
+  "loves": [
+   {
+    "en": "Goldflux Ore",
+    "src": [
+     "gamerant"
+    ]
+   },
+   {
+    "dish": "dish-bbq-meatshrooms",
+    "en": "BBQ Meatshrooms",
+    "src": [
+     "gamerant"
+    ]
+   },
+   {
+    "en": "Starfruit Celestial Punch",
+    "src": [
+     "calc"
+    ]
+   },
+   {
+    "dish": "dish-sea-urchin-lobster-bisque",
+    "en": "Sea Urchin Lobster Bisque",
+    "src": [
+     "calc"
+    ]
+   }
+  ],
+  "likes": [
+   "Green",
+   "Stone",
+   "Meat Dish",
+   "Teal",
+   "Fridge"
+  ],
+  "dislikes": [
+   "Vegetable Dish",
+   "Plastic",
+   "Classic"
+  ],
+  "roles": {
+   "en": "Gemsmith",
+   "ko": "보석 장인"
+  }
+ },
+ {
+  "id": "npc-tika",
+  "names": {
+   "en": "Tika",
+   "ko": "티카"
+  },
+  "origin": "taffeh",
+  "join": "invited",
+  "birthday": "08-16",
+  "loves": [
+   {
+    "en": "Chic Black Cat-Eye Sunglasses",
+    "src": [
+     "gamerant"
+    ]
+   },
+   {
+    "dish": "dish-fruit-fiesta-donut",
+    "en": "Fruit Fiesta Donut",
+    "src": [
+     "gamerant"
+    ]
+   },
+   {
+    "en": "Avocuddle Experimental Planter Box",
+    "src": [
+     "gamerant"
+    ]
+   },
+   {
+    "en": "Avocado",
+    "src": [
+     "gamerant"
+    ]
+   },
+   {
+    "en": "Hexia Harvest Crunch Salad",
+    "src": [
+     "calc"
+    ]
+   },
+   {
+    "dish": "dish-mushroom-soup",
+    "en": "Mushroom Soup",
+    "src": [
+     "calc"
+    ]
+   }
+  ],
+  "likes": [
+   "Yarn",
+   "Wood",
+   "Green",
+   "Tree Fruit",
+   "Farm Decor",
+   "Contains Fruit"
+  ],
+  "dislikes": [
+   "Wildgrass",
+   "Study Supplies"
+  ],
+  "roles": {
+   "en": "Agriculture Student",
+   "ko": "농학과 학생"
+  }
+ },
+ {
+  "id": "npc-trixie",
+  "names": {
+   "en": "Trixie",
+   "ko": "트릭시"
+  },
+  "origin": null,
+  "join": "coordinator",
+  "birthday": "04-01",
+  "loves": [
+   {
+    "dish": "dish-aromatic-fruit-tea",
+    "en": "Aromatic Fruit Tea",
+    "src": [
+     "calc"
+    ]
+   },
+   {
+    "dish": "dish-rainbow-fruit-rice-bowl",
+    "en": "Rainbow Fruit Rice Bowl",
+    "src": [
+     "calc"
+    ]
+   }
+  ],
+  "likes": [],
+  "dislikes": []
+ },
+ {
+  "id": "npc-yunguo",
+  "names": {
+   "en": "Yunguo",
+   "ko": "윈키"
+  },
+  "origin": "hexia",
+  "join": "invited",
+  "birthday": "09-19",
+  "loves": [
+   {
+    "en": "Bamboo Log",
+    "src": [
+     "gamerant",
+     "calc"
+    ]
+   },
+   {
+    "dish": "dish-grannys-veggie-fried-rice",
+    "en": "Granny's Veggie Fried Rice",
+    "src": [
+     "gamerant",
+     "calc"
+    ]
+   },
+   {
+    "en": "Apple",
+    "src": [
+     "gamerant",
+     "calc"
+    ]
+   },
+   {
+    "dish": "dish-bamboo-apple-slushie",
+    "en": "Bamboo Apple Slushie",
+    "src": [
+     "gamerant"
+    ]
+   }
+  ],
+  "likes": [
+   "Bamboo",
+   "Farm Decor",
+   "Green",
+   "Red",
+   "Fertilizer"
+  ],
+  "dislikes": [
+   "Black",
+   "Plastic"
+  ],
+  "roles": {
+   "en": "Cultivator",
+   "ko": "농사 전문가"
+  }
+ },
+ {
+  "id": "npc-nalo",
+  "names": {
+   "en": "Nalo"
+  },
+  "origin": "galactic-bazaar",
+  "join": "unknown",
+  "birthday": null,
+  "loves": [
+   {
+    "dish": "dish-blissful-floral-and-fruit-tea",
+    "en": "Blissful Floral & Fruit Tea",
+    "src": [
+     "calc"
+    ]
+   },
+   {
+    "en": "Honeybell Squash Pie",
+    "src": [
+     "calc"
+    ]
+   }
+  ],
+  "likes": [],
+  "dislikes": []
+ }
+]

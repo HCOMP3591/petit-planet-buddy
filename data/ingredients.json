@@ -1,0 +1,463 @@
+[
+ {
+  "id": "ing-apple",
+  "names": {
+   "en": "Apple",
+   "ko": "사과"
+  },
+  "kind": "item",
+  "parent": "ing-fruit",
+  "from": "harvest"
+ },
+ {
+  "id": "ing-avocado",
+  "names": {
+   "en": "Avocado",
+   "ko": "아보카도"
+  },
+  "kind": "item",
+  "parent": "ing-fruit",
+  "from": "harvest"
+ },
+ {
+  "id": "ing-blueberry",
+  "names": {
+   "en": "Blueberry",
+   "ko": "블루베리"
+  },
+  "kind": "item",
+  "parent": "ing-fruit",
+  "from": "harvest"
+ },
+ {
+  "id": "ing-cactus-fruit",
+  "names": {
+   "en": "Cactus Fruit",
+   "ko": "선인장 열매"
+  },
+  "kind": "item",
+  "parent": "ing-fruit",
+  "from": "harvest"
+ },
+ {
+  "id": "ing-dragon-fruit",
+  "names": {
+   "en": "Dragon Fruit",
+   "ko": "용과"
+  },
+  "kind": "item",
+  "parent": "ing-fruit",
+  "from": "harvest"
+ },
+ {
+  "id": "ing-mango",
+  "names": {
+   "en": "Mango",
+   "ko": "망고"
+  },
+  "kind": "item",
+  "parent": "ing-fruit",
+  "from": "harvest"
+ },
+ {
+  "id": "ing-melon",
+  "names": {
+   "en": "Melon",
+   "ko": "멜론"
+  },
+  "kind": "item",
+  "parent": "ing-fruit",
+  "from": "harvest"
+ },
+ {
+  "id": "ing-passion-fruit",
+  "names": {
+   "en": "Passion Fruit",
+   "ko": "패션프루트"
+  },
+  "kind": "item",
+  "parent": "ing-fruit",
+  "from": "harvest"
+ },
+ {
+  "id": "ing-pineapple",
+  "names": {
+   "en": "Pineapple",
+   "ko": "파인애플"
+  },
+  "kind": "item",
+  "parent": "ing-fruit",
+  "from": "harvest"
+ },
+ {
+  "id": "ing-plum",
+  "names": {
+   "en": "Plum",
+   "ko": "자두"
+  },
+  "kind": "item",
+  "parent": "ing-fruit",
+  "from": "harvest"
+ },
+ {
+  "id": "ing-strawberry",
+  "names": {
+   "en": "Strawberry",
+   "ko": "딸기"
+  },
+  "kind": "item",
+  "parent": "ing-fruit",
+  "from": "harvest"
+ },
+ {
+  "id": "ing-cabbage",
+  "names": {
+   "en": "Cabbage",
+   "ko": "양배추"
+  },
+  "kind": "item",
+  "parent": "ing-vegetable",
+  "from": "harvest"
+ },
+ {
+  "id": "ing-carrot",
+  "names": {
+   "en": "Carrot",
+   "ko": "당근"
+  },
+  "kind": "item",
+  "parent": "ing-vegetable",
+  "from": "harvest"
+ },
+ {
+  "id": "ing-cucumber",
+  "names": {
+   "en": "Cucumber",
+   "ko": "오이"
+  },
+  "kind": "item",
+  "parent": "ing-vegetable",
+  "from": "harvest"
+ },
+ {
+  "id": "ing-eggplant",
+  "names": {
+   "en": "Eggplant",
+   "ko": "가지"
+  },
+  "kind": "item",
+  "parent": "ing-vegetable",
+  "from": "harvest"
+ },
+ {
+  "id": "ing-garlic",
+  "names": {
+   "en": "Garlic",
+   "ko": "마늘"
+  },
+  "kind": "item",
+  "parent": "ing-vegetable",
+  "from": "harvest"
+ },
+ {
+  "id": "ing-pepper",
+  "names": {
+   "en": "Pepper",
+   "ko": "고추"
+  },
+  "kind": "item",
+  "parent": "ing-vegetable",
+  "from": "harvest"
+ },
+ {
+  "id": "ing-potato",
+  "names": {
+   "en": "Potato",
+   "ko": "감자"
+  },
+  "kind": "item",
+  "parent": "ing-vegetable",
+  "from": "harvest"
+ },
+ {
+  "id": "ing-tomato",
+  "names": {
+   "en": "Tomato",
+   "ko": "토마토"
+  },
+  "kind": "item",
+  "parent": "ing-vegetable",
+  "from": "harvest"
+ },
+ {
+  "id": "ing-corn",
+  "names": {
+   "en": "Corn",
+   "ko": "옥수수"
+  },
+  "kind": "item",
+  "parent": "ing-vegetable",
+  "from": "harvest"
+ },
+ {
+  "id": "ing-bamboo-shoot",
+  "names": {
+   "en": "Bamboo Shoot",
+   "ko": "죽순"
+  },
+  "kind": "item",
+  "from": "forage"
+ },
+ {
+  "id": "ing-mushroom",
+  "names": {
+   "en": "Mushroom",
+   "ko": "버섯"
+  },
+  "kind": "item",
+  "from": "forage"
+ },
+ {
+  "id": "ing-rice",
+  "names": {
+   "en": "Rice",
+   "ko": "쌀"
+  },
+  "kind": "item",
+  "parent": "ing-grain",
+  "from": "harvest"
+ },
+ {
+  "id": "ing-wheat",
+  "names": {
+   "en": "Wheat",
+   "ko": "밀"
+  },
+  "kind": "item",
+  "parent": "ing-grain",
+  "from": "harvest"
+ },
+ {
+  "id": "ing-meat",
+  "names": {
+   "en": "Meat",
+   "ko": "고기"
+  },
+  "kind": "item",
+  "parent": "ing-animal"
+ },
+ {
+  "id": "ing-egg",
+  "names": {
+   "en": "Egg",
+   "ko": "달걀"
+  },
+  "kind": "item",
+  "parent": "ing-animal"
+ },
+ {
+  "id": "ing-milk",
+  "names": {
+   "en": "Milk",
+   "ko": "우유"
+  },
+  "kind": "item",
+  "parent": "ing-animal"
+ },
+ {
+  "id": "ing-crab",
+  "names": {
+   "en": "Crab",
+   "ko": "게"
+  },
+  "kind": "item",
+  "parent": "ing-seafood",
+  "from": "seafood"
+ },
+ {
+  "id": "ing-lobster",
+  "names": {
+   "en": "Lobster",
+   "ko": "랍스터"
+  },
+  "kind": "item",
+  "parent": "ing-seafood",
+  "from": "seafood"
+ },
+ {
+  "id": "ing-shrimp",
+  "names": {
+   "en": "Shrimp",
+   "ko": "새우"
+  },
+  "kind": "item",
+  "parent": "ing-seafood",
+  "from": "seafood"
+ },
+ {
+  "id": "ing-sea-urchin",
+  "names": {
+   "en": "Sea Urchin",
+   "ko": "성게"
+  },
+  "kind": "item",
+  "parent": "ing-seafood",
+  "from": "seafood"
+ },
+ {
+  "id": "ing-shellfish",
+  "names": {
+   "en": "Shellfish",
+   "ko": "조개류"
+  },
+  "kind": "item",
+  "parent": "ing-seafood",
+  "from": "seafood"
+ },
+ {
+  "id": "ing-freshwater-fish",
+  "names": {
+   "en": "Freshwater Fish",
+   "ko": "민물고기"
+  },
+  "kind": "item",
+  "parent": "ing-fish",
+  "from": "fishing"
+ },
+ {
+  "id": "ing-saltwater-fish",
+  "names": {
+   "en": "Saltwater Fish",
+   "ko": "바닷물고기"
+  },
+  "kind": "item",
+  "parent": "ing-fish",
+  "from": "fishing"
+ },
+ {
+  "id": "ing-flower",
+  "names": {
+   "en": "Flower",
+   "ko": "꽃"
+  },
+  "kind": "item",
+  "from": "forage"
+ },
+ {
+  "id": "ing-fruit",
+  "names": {
+   "en": "Fruit",
+   "ko": "과일류"
+  },
+  "kind": "category",
+  "from": "harvest"
+ },
+ {
+  "id": "ing-vegetable",
+  "names": {
+   "en": "Vegetable",
+   "ko": "야채류"
+  },
+  "kind": "category",
+  "from": "harvest"
+ },
+ {
+  "id": "ing-grain",
+  "names": {
+   "en": "Grain",
+   "ko": "곡물류"
+  },
+  "kind": "category",
+  "from": "harvest"
+ },
+ {
+  "id": "ing-fish",
+  "names": {
+   "en": "Fish",
+   "ko": "어류"
+  },
+  "kind": "category",
+  "from": "fishing"
+ },
+ {
+  "id": "ing-seafood",
+  "names": {
+   "en": "Seafood",
+   "ko": "해산물"
+  },
+  "kind": "category",
+  "from": "seafood"
+ },
+ {
+  "id": "ing-animal",
+  "names": {
+   "en": "Animal Ingredient",
+   "ko": "동물성 식재료"
+  },
+  "kind": "category"
+ },
+ {
+  "id": "ing-plant",
+  "names": {
+   "en": "Plant Ingredient",
+   "ko": "식물성 식재료"
+  },
+  "kind": "category"
+ },
+ {
+  "id": "ing-red-fruit",
+  "names": {
+   "en": "Red Fruit",
+   "ko": "빨간 과일"
+  },
+  "kind": "category"
+ },
+ {
+  "id": "ing-yellow-fruit",
+  "names": {
+   "en": "Yellow Fruit",
+   "ko": "노란 과일"
+  },
+  "kind": "category"
+ },
+ {
+  "id": "ing-green-fruit",
+  "names": {
+   "en": "Green Fruit",
+   "ko": "초록 과일"
+  },
+  "kind": "category"
+ },
+ {
+  "id": "ing-blue-fruit",
+  "names": {
+   "en": "Blue Fruit",
+   "ko": "파란 과일"
+  },
+  "kind": "category"
+ },
+ {
+  "id": "ing-green-vegetable",
+  "names": {
+   "en": "Green Vegetable",
+   "ko": "초록 야채"
+  },
+  "kind": "category"
+ },
+ {
+  "id": "ing-red-vegetable",
+  "names": {
+   "en": "Red Vegetable",
+   "ko": "빨간 야채"
+  },
+  "kind": "category"
+ },
+ {
+  "id": "ing-yellow-vegetable",
+  "names": {
+   "en": "Yellow Vegetable",
+   "ko": "노란 야채"
+  },
+  "kind": "category"
+ }
+]

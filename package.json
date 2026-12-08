@@ -1,0 +1,53 @@
+{
+  "name": "petit-planet-buddy",
+  "version": "0.1.0",
+  "description": "Unofficial cozy overlay companion for Petit Planet: daily list, field guide, cooking finder, neighbors.",
+  "main": "src/main/main.js",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test \"tests/*.test.js\"",
+    "build-data": "node scripts/build-data.js && node scripts/build-i18n.js",
+    "validate-data": "node scripts/validate-data.js",
+    "dist": "electron-builder --win portable --publish never",
+    "site:sync": "node scripts/sync-site.js",
+    "e2e": "bash scripts/run-e2e.sh"
+  },
+  "devDependencies": {
+    "electron": "^45.6.1",
+    "electron-builder": "^26.18.0"
+  },
+  "build": {
+    "appId": "io.github.petit-planet-buddy",
+    "productName": "PetitPlanetBuddy",
+    "copyright": "Fan-made, unofficial",
+    "files": [
+      "src/**",
+      "data/**",
+      "build/icon.png",
+      "package.json"
+    ],
+    "asar": true,
+    "directories": {
+      "buildResources": "build",
+      "output": "dist"
+    },
+    "win": {
+      "target": [
+        "portable"
+      ],
+      "icon": "build/icon.png"
+    },
+    "portable": {
+      "artifactName": "PetitPlanetBuddy.exe"
+    }
+  },
+  "buddy": {
+    "dataBaseUrl": "https://hcomp3591.github.io/petit-planet-buddy/data",
+    "repo": "HCOMP3591/petit-planet-buddy"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/HCOMP3591/petit-planet-buddy.git"
+  }
+}

@@ -1,0 +1,68 @@
+{
+ "resetHour": 6,
+ "tasks": [
+  {
+   "id": "d-quests",
+   "names": {
+    "en": "Daily requests",
+    "ko": "일일 의뢰",
+    "zh": "每日委托",
+    "ja": "デイリー依頼"
+   }
+  },
+  {
+   "id": "d-chat",
+   "names": {
+    "en": "Chat with neighbors",
+    "ko": "이웃과 대화",
+    "zh": "和邻居聊天",
+    "ja": "住人とおしゃべり"
+   }
+  },
+  {
+   "id": "d-gift",
+   "names": {
+    "en": "Give each neighbor a gift",
+    "ko": "이웃에게 선물",
+    "zh": "给邻居送礼",
+    "ja": "住人にプレゼント"
+   }
+  },
+  {
+   "id": "d-crops",
+   "names": {
+    "en": "Water and harvest crops",
+    "ko": "작물 물 주기·수확",
+    "zh": "浇水和收获",
+    "ja": "水やり・収穫"
+   }
+  },
+  {
+   "id": "d-shop",
+   "names": {
+    "en": "Check restocked shops",
+    "ko": "상점 재입고 확인",
+    "zh": "查看商店补货",
+    "ja": "ショップの再入荷チェック"
+   }
+  },
+  {
+   "id": "d-voyage",
+   "names": {
+    "en": "Starsea voyage",
+    "ko": "별바다 항해",
+    "zh": "星海航行",
+    "ja": "星海の航海"
+   }
+  },
+  {
+   "id": "d-cook",
+   "names": {
+    "en": "Try a new dish",
+    "ko": "새 요리 시도",
+    "zh": "尝试新料理",
+    "ja": "新しい料理に挑戦"
+   }
+  }
+ ]
+}

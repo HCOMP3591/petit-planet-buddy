@@ -1,0 +1,28 @@
+/* Shared by the app and the download site: a tiny planet's night sky, pastel and calm. */
+@font-face {
+  font-family: "Nunito";
+  src: url("fonts/nunito.woff2") format("woff2");
+  font-weight: 200 1000;
+  font-display: swap;
+}
+:root {
+  --moon: #f7f5ff;      /* page */
+  --paper: #ffffff;     /* raised surfaces */
+  --ink: #2e2a5a;       /* starsea indigo text */
+  --ink-soft: #77739f;
+  --lilac: #b8a9f0;
+  --lilac-deep: #8f7de0;
+  --lilac-soft: #eeeaff;
+  --mint: #8fd9b6;      /* sprout */
+  --mint-deep: #4fb88a;
+  --mint-soft: #e2f7ec;
+  --peach: #ffc9a8;
+  --peach-soft: #fff0e6;
+  --star: #ffd66b;
+  --night: #3b3576;
+  --line: #e6e1fb;
+  --radius-l: 22px;
+  --radius-m: 14px;
+  --radius-s: 9px;
+  --font: "Nunito", "Segoe UI", "Malgun Gothic", "Apple SD Gothic Neo", "Yu Gothic UI", "Hiragino Maru Gothic ProN", "Microsoft YaHei UI", system-ui, sans-serif;
+}

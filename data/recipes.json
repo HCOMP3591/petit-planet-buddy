@@ -1,0 +1,4283 @@
+[
+ {
+  "id": "dish-aromatic-fruit-tea",
+  "names": {
+   "en": "Aromatic Fruit Tea",
+   "ko": "향긋한 과일차"
+  },
+  "category": "simple",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 2,
+    "any": [
+     "ing-fruit"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-blissful-floral-and-fruit-tea",
+  "names": {
+   "en": "Blissful Floral & Fruit Tea",
+   "ko": "햇살 과일 꽃차"
+  },
+  "category": "simple",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-fruit",
+     "ing-flower"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-flower"
+    ]
+   }
+  ],
+  "sources": 3,
+  "conflict": "GameRant lists 2 Flowers"
+ },
+ {
+  "id": "dish-carrot-and-meat-stew",
+  "names": {
+   "en": "Carrot & Meat Stew",
+   "ko": "당근 고기 스튜"
+  },
+  "category": "simple",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-carrot"
+    ],
+    "grade": "plump"
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-meat"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-catch-of-the-day-soup",
+  "names": {
+   "en": "Catch of the Day Soup",
+   "ko": "제철 생선탕"
+  },
+  "category": "simple",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 2,
+    "any": [
+     "ing-fish"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-chilled-fruit-noodles",
+  "names": {
+   "en": "Chilled Fruit Noodles"
+  },
+  "category": "simple",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-fruit"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-wheat"
+    ],
+    "grade": "plump"
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-country-side-congee",
+  "names": {
+   "en": "Country-Side Congee",
+   "ko": "시골식 죽"
+  },
+  "category": "simple",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-vegetable"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-grain"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-crab-and-clam-stir-fry",
+  "names": {
+   "en": "Crab & Clam Stir-Fry",
+   "ko": "조개 볶음"
+  },
+  "category": "simple",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-crab"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-shellfish"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-foragers-salad",
+  "names": {
+   "en": "Forager's Salad",
+   "ko": "천연 샐러드"
+  },
+  "category": "simple",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-fruit",
+     "ing-flower"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-mushroom"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-four-seasons-soup",
+  "names": {
+   "en": "Four Seasons Soup",
+   "ko": "사계절 채소 과일 수프"
+  },
+  "category": "simple",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-fruit"
+    ],
+    "grade": "plump"
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-vegetable"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-fruit-infused-fish-stew",
+  "names": {
+   "en": "Fruit-Infused Fish Stew",
+   "ko": "과일 생선 스튜"
+  },
+  "category": "simple",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-fruit"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-fish"
+    ],
+    "grade": "rare"
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-fruity-seafood-laksa",
+  "names": {
+   "en": "Fruity Seafood Laksa",
+   "ko": "생과일 해산물 락사"
+  },
+  "category": "simple",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-fruit"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-seafood"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-full-sail-shrimp-and-fish-soup",
+  "names": {
+   "en": "Full Sail Shrimp & Fish Soup",
+   "ko": "멋쟁이 생선 새우탕"
+  },
+  "category": "simple",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-saltwater-fish"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-shrimp"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-grain-porridge",
+  "names": {
+   "en": "Grain Porridge",
+   "ko": "곡물죽"
+  },
+  "category": "simple",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 2,
+    "any": [
+     "ing-grain"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-mount-veggie-mash",
+  "names": {
+   "en": "Mount Veggie Mash"
+  },
+  "category": "simple",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-potato"
+    ],
+    "grade": "plump"
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-vegetable"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-mushroom-and-fish-broth",
+  "names": {
+   "en": "Mushroom & Fish Broth",
+   "ko": "버섯 생선 수프"
+  },
+  "category": "simple",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-mushroom"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-fish"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-mushroom-soup",
+  "names": {
+   "en": "Mushroom Soup",
+   "ko": "버섯 수프"
+  },
+  "category": "simple",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 2,
+    "any": [
+     "ing-mushroom"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-pineapple-risotto",
+  "names": {
+   "en": "Pineapple Risotto"
+  },
+  "category": "simple",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-pineapple"
+    ],
+    "grade": "plump"
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-grain"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-seafood-combo-noodle-soup",
+  "names": {
+   "en": "Seafood Combo Noodle Soup"
+  },
+  "category": "simple",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-lobster",
+     "ing-crab"
+    ],
+    "grade": "rare"
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-wheat"
+    ]
+   }
+  ],
+  "sources": 3,
+  "conflict": "Game-M: Rare Seafood"
+ },
+ {
+  "id": "dish-seafood-congee",
+  "names": {
+   "en": "Seafood Congee",
+   "ko": "해물죽"
+  },
+  "category": "simple",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-seafood"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-grain"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-sea-urchin-lobster-bisque",
+  "names": {
+   "en": "Sea Urchin Lobster Bisque",
+   "ko": "성게 랍스터 수프"
+  },
+  "category": "simple",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-sea-urchin"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-lobster"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-shellfish-congee",
+  "names": {
+   "en": "Shellfish Congee",
+   "ko": "조개죽"
+  },
+  "category": "simple",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-shellfish"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-grain"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-spring-noodle-soup",
+  "names": {
+   "en": "Spring Noodle Soup"
+  },
+  "category": "simple",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 2,
+    "any": [
+     "ing-wheat"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-steamed-eggs-with-meat-patty",
+  "names": {
+   "en": "Steamed Eggs with Meat Patty",
+   "ko": "다진 고기 달걀찜"
+  },
+  "category": "simple",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-meat"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-egg"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-steamed-seafood",
+  "names": {
+   "en": "Steamed Seafood",
+   "ko": "해물찜"
+  },
+  "category": "simple",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 2,
+    "any": [
+     "ing-seafood"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-tomato-braised-fish",
+  "names": {
+   "en": "Tomato Braised Fish",
+   "ko": "토마토 생선탕"
+  },
+  "category": "simple",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-tomato"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-freshwater-fish"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-tomato-lobster-bisque",
+  "names": {
+   "en": "Tomato Lobster Bisque",
+   "ko": "토마토 랍스터 수프"
+  },
+  "category": "simple",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-tomato"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-lobster"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-veggie-soba",
+  "names": {
+   "en": "Veggie Soba",
+   "ko": "시골식 채소국수"
+  },
+  "category": "simple",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-wheat"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-vegetable"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-veggie-stir-fry",
+  "names": {
+   "en": "Veggie Stir-Fry",
+   "ko": "채소 볶음"
+  },
+  "category": "simple",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 2,
+    "any": [
+     "ing-vegetable"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-cloud-froth-wheat-milk",
+  "names": {
+   "en": "Cloud-Froth Wheat Milk",
+   "ko": "몽글몽글 귀리 우유"
+  },
+  "category": "simple",
+  "tool": "blender",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-grain"
+    ],
+    "grade": "rare"
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-milk"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-dazzling-juice",
+  "names": {
+   "en": "Dazzling Juice",
+   "ko": "눈부신 주스"
+  },
+  "category": "simple",
+  "tool": "blender",
+  "ingredients": [
+   {
+    "qty": 2,
+    "any": [
+     "ing-fruit"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-flower-fruit-claypot-milk",
+  "names": {
+   "en": "Flower Fruit Claypot Milk",
+   "ko": "꽃과일 단지 우유"
+  },
+  "category": "simple",
+  "tool": "blender",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-milk"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-flower",
+     "ing-fruit"
+    ]
+   }
+  ],
+  "sources": 2
+ },
+ {
+  "id": "dish-fruit-and-veggie-juice",
+  "names": {
+   "en": "Fruit & Veggie Juice",
+   "ko": "그린 주스"
+  },
+  "category": "simple",
+  "tool": "blender",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-fruit"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-vegetable"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-pinecarrot-blaze",
+  "names": {
+   "en": "Pinecarrot Blaze",
+   "ko": "불꽃 로로"
+  },
+  "category": "simple",
+  "tool": "blender",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-carrot"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-pineapple"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-tranquil-fruity-rice-brew",
+  "names": {
+   "en": "Tranquil Fruity Rice Brew",
+   "ko": "달콤 쌀과자 감주"
+  },
+  "category": "simple",
+  "tool": "blender",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-fruit"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-grain"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-veggie-rice-yogurt",
+  "names": {
+   "en": "Veggie Rice Yogurt",
+   "ko": "달콤 쌀 요거트"
+  },
+  "category": "simple",
+  "tool": "blender",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-rice"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-vegetable"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-baked-rice-pudding",
+  "names": {
+   "en": "Baked Rice Pudding",
+   "ko": "구운 쌀 푸딩"
+  },
+  "category": "simple",
+  "tool": "oven",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-rice"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-milk"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-fish-baked-clay-pot-rice",
+  "names": {
+   "en": "Fish Baked Clay Pot Rice",
+   "ko": "생선 도리아"
+  },
+  "category": "simple",
+  "tool": "oven",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-fish"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-grain"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-fruit-crusted-baked-fish",
+  "names": {
+   "en": "Fruit-Crusted Baked Fish",
+   "ko": "바삭 과일 생선구이"
+  },
+  "category": "simple",
+  "tool": "oven",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-fruit"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-fish"
+    ],
+    "grade": "rare"
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-grilled-fish-and-veggies",
+  "names": {
+   "en": "Grilled Fish & Veggies",
+   "ko": "채소 생선구이"
+  },
+  "category": "simple",
+  "tool": "oven",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-freshwater-fish"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-vegetable"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-pineapple-fish-skewers",
+  "names": {
+   "en": "Pineapple Fish Skewers",
+   "ko": "파인애플 생선 꼬치 조림"
+  },
+  "category": "simple",
+  "tool": "oven",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-fish"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-pineapple"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-seafood-clay-pot-rice",
+  "names": {
+   "en": "Seafood Clay Pot Rice",
+   "ko": "해물 도리아"
+  },
+  "category": "simple",
+  "tool": "oven",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-lobster",
+     "ing-crab"
+    ],
+    "grade": "rare"
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-grain"
+    ]
+   }
+  ],
+  "sources": 3,
+  "conflict": "Game-M: Rare Seafood"
+ },
+ {
+  "id": "dish-sizzling-mixed-fruit-skewers",
+  "names": {
+   "en": "Sizzling Mixed Fruit Skewers"
+  },
+  "category": "simple",
+  "tool": "oven",
+  "ingredients": [
+   {
+    "qty": 2,
+    "any": [
+     "ing-fruit"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-tomato-potato-cakes",
+  "names": {
+   "en": "Tomato Potato Cakes",
+   "ko": "토마토 해시브라운 구이"
+  },
+  "category": "simple",
+  "tool": "oven",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-potato"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-tomato"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-wheat-cake",
+  "names": {
+   "en": "Wheat Cake",
+   "ko": "통밀 케이크"
+  },
+  "category": "simple",
+  "tool": "oven",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-grain"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-egg"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-jumbo-fish-temaki",
+  "names": {
+   "en": "Jumbo Fish Temaki",
+   "ko": "대형 연어 마끼"
+  },
+  "category": "signature",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-saltwater-fish"
+    ],
+    "grade": "rare"
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-vegetable"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-rice"
+    ],
+    "grade": "plump"
+   }
+  ],
+  "sources": 3,
+  "conflict": "Game-M: Rare Rice, plain fish"
+ },
+ {
+  "id": "dish-crystal-fish-rice",
+  "names": {
+   "en": "Crystal Fish Rice",
+   "ko": "영롱한 물고기찜 덮밥"
+  },
+  "category": "signature",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-freshwater-fish"
+    ],
+    "grade": "rare"
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-rice"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-vegetable"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-shrimp-and-fish-tempura",
+  "names": {
+   "en": "Shrimp & Fish Tempura",
+   "ko": "돌돌 새우 물고기튀김"
+  },
+  "category": "signature",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-shrimp"
+    ],
+    "grade": "rare"
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-grain"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-fish"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-spicy-salsa-wrap",
+  "names": {
+   "en": "Spicy Salsa Wrap",
+   "ko": "살사 소스 매콤 부리토"
+  },
+  "category": "signature",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-pepper"
+    ],
+    "grade": "plump"
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-meat"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-grain"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-chakalaka-clam-chowder",
+  "names": {
+   "en": "Chakalaka Clam Chowder",
+   "ko": "차카조개 수프"
+  },
+  "category": "signature",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-shellfish"
+    ],
+    "grade": "rare"
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-pepper"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-vegetable"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-hearty-fish-and-veggie-ramen",
+  "names": {
+   "en": "Hearty Fish & Veggie Ramen"
+  },
+  "category": "signature",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-wheat"
+    ],
+    "grade": "plump"
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-fish"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-vegetable"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-chromabloom-melon-tea",
+  "names": {
+   "en": "Chromabloom Melon Tea"
+  },
+  "category": "signature",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 2,
+    "any": [
+     "ing-melon"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-flower"
+    ],
+    "grade": "rare"
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-hearty-mixed-stew",
+  "names": {
+   "en": "Hearty Mixed Stew"
+  },
+  "category": "signature",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-mushroom"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-vegetable"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-corn"
+    ],
+    "grade": "plump"
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-simmered-fish-and-bamboo-soup",
+  "names": {
+   "en": "Simmered Fish and Bamboo Soup",
+   "ko": "푹 끓인 생선탕"
+  },
+  "category": "signature",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-bamboo-shoot"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-vegetable"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-fish"
+    ],
+    "grade": "rare"
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-rare-crab-and-spring-bamboo-broth",
+  "names": {
+   "en": "Rare Crab & Spring Bamboo Broth",
+   "ko": "진귀한 게살 죽순탕"
+  },
+  "category": "signature",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-crab"
+    ],
+    "grade": "rare"
+   },
+   {
+    "qty": 2,
+    "any": [
+     "ing-bamboo-shoot"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-golden-jade-salad",
+  "names": {
+   "en": "Golden Jade Salad"
+  },
+  "category": "signature",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-cucumber"
+    ],
+    "grade": "plump"
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-tomato"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-cabbage"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-spicy-smashatouille-rice",
+  "names": {
+   "en": "Spicy Smashatouille Rice"
+  },
+  "category": "signature",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-eggplant"
+    ],
+    "grade": "plump"
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-pepper"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-rice"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-mille-feuille-cabbage-pot",
+  "names": {
+   "en": "Mille-Feuille Cabbage Pot"
+  },
+  "category": "signature",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-cabbage"
+    ],
+    "grade": "plump"
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-meat"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-garlic"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-spicy-lobster-soup",
+  "names": {
+   "en": "Spicy Lobster Soup"
+  },
+  "category": "signature",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-fruit"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-pepper"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-lobster"
+    ],
+    "grade": "rare"
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-field-and-orchard-salad",
+  "names": {
+   "en": "Field & Orchard Salad"
+  },
+  "category": "signature",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-fruit"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-carrot"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-cucumber"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-urchin-shell-steamed-egg",
+  "names": {
+   "en": "Urchin Shell Steamed Egg"
+  },
+  "category": "signature",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-sea-urchin"
+    ],
+    "grade": "rare"
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-crab"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-egg"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-dreamy-gardens-bounty-feast",
+  "names": {
+   "en": "Dreamy Garden's Bounty Feast"
+  },
+  "category": "signature",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-bamboo-shoot"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-vegetable"
+    ],
+    "grade": "gold"
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-flower"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-dreamy-fish-trio",
+  "names": {
+   "en": "Dreamy Fish Trio"
+  },
+  "category": "signature",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-saltwater-fish"
+    ],
+    "grade": "gold"
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-mushroom"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-tomato"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-tomato-and-bamboo-shoot-borscht",
+  "names": {
+   "en": "Tomato & Bamboo Shoot Borscht",
+   "ko": "토마토 죽순 홍송탕"
+  },
+  "category": "signature",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-tomato"
+    ],
+    "grade": "plump"
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-bamboo-shoot"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-potato"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-pitaya-berry-bowl",
+  "names": {
+   "en": "Pitaya Berry Bowl"
+  },
+  "category": "signature",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-dragon-fruit"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-blueberry"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-milk"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-fruity-wheat-milk",
+  "names": {
+   "en": "Fruity Wheat Milk",
+   "ko": "만향과 오트밀크"
+  },
+  "category": "signature",
+  "tool": "blender",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-fruit"
+    ],
+    "grade": "plump"
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-wheat"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-milk"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-hexian-rice-and-wheat-juice",
+  "names": {
+   "en": "Hexian Rice & Wheat Juice",
+   "ko": "헤샤 쌀보리 우유"
+  },
+  "category": "signature",
+  "tool": "blender",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-rice"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-wheat"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-milk"
+    ]
+   }
+  ],
+  "sources": 2
+ },
+ {
+  "id": "dish-prime-veggie-wheat-blend",
+  "names": {
+   "en": "Prime Veggie Wheat Blend"
+  },
+  "category": "signature",
+  "tool": "blender",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-vegetable"
+    ],
+    "grade": "plump"
+   },
+   {
+    "qty": 2,
+    "any": [
+     "ing-wheat"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-vibrant-veggie-juice",
+  "names": {
+   "en": "Vibrant Veggie Juice",
+   "ko": "알록달록 채소 착즙 주스"
+  },
+  "category": "signature",
+  "tool": "blender",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-red-fruit"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-green-vegetable"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-yellow-fruit"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-hexian-fruity-rice-drink",
+  "names": {
+   "en": "Hexian Fruity Rice Drink",
+   "ko": "헤샤 과일 감주"
+  },
+  "category": "signature",
+  "tool": "blender",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-rice"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-apple"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-plum"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-berry-bloom-milk",
+  "names": {
+   "en": "Berry Bloom Milk"
+  },
+  "category": "signature",
+  "tool": "blender",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-strawberry"
+    ],
+    "grade": "plump"
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-flower"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-milk"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-hexian-fruit-blend",
+  "names": {
+   "en": "Hexian Fruit Blend",
+   "ko": "헤샤 열매 한 잔"
+  },
+  "category": "signature",
+  "tool": "blender",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-apple"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-plum"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-melon"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-taffean-fruit-blend",
+  "names": {
+   "en": "Taffean Fruit Blend"
+  },
+  "category": "signature",
+  "tool": "blender",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-cactus-fruit"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-avocado"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-mango"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-dragon-fruit-and-mango-yogurt",
+  "names": {
+   "en": "Dragon Fruit & Mango Yogurt"
+  },
+  "category": "signature",
+  "tool": "blender",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-dragon-fruit"
+    ],
+    "grade": "plump"
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-mango"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-milk"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-seared-seafood-platter",
+  "names": {
+   "en": "Seared Seafood Platter",
+   "ko": "생선·새우·조개구이"
+  },
+  "category": "signature",
+  "tool": "oven",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-saltwater-fish"
+    ],
+    "grade": "rare"
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-shrimp"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-shellfish"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-fried-fish-and-tomato-pizza",
+  "names": {
+   "en": "Fried Fish & Tomato Pizza",
+   "ko": "토마토 생선튀김 피자"
+  },
+  "category": "signature",
+  "tool": "oven",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-tomato"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-fish"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-wheat"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-seaside-skewers",
+  "names": {
+   "en": "Seaside Skewers",
+   "ko": "해안풍 꼬치구이"
+  },
+  "category": "signature",
+  "tool": "oven",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-crab",
+     "ing-lobster"
+    ],
+    "grade": "rare"
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-fruit"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-meat"
+    ]
+   }
+  ],
+  "sources": 3,
+  "conflict": "Game-M: Rare Seafood"
+ },
+ {
+  "id": "dish-mushroom-fruit-and-veggie-skewer",
+  "names": {
+   "en": "Mushroom, Fruit, & Veggie Skewer",
+   "ko": "버섯 채소 과일 꼬치"
+  },
+  "category": "signature",
+  "tool": "oven",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-mushroom"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-vegetable"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-fruit"
+    ]
+   }
+  ],
+  "sources": 2
+ },
+ {
+  "id": "dish-steamed-rice-cake",
+  "names": {
+   "en": "Steamed Rice Cake"
+  },
+  "category": "signature",
+  "tool": "oven",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-grain"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-rice"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-milk"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-fruity-popcorn",
+  "names": {
+   "en": "Fruity Popcorn",
+   "ko": "과일맛 팝콘"
+  },
+  "category": "signature",
+  "tool": "oven",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-corn"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-red-fruit"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-yellow-fruit"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-floral-melon-pie",
+  "names": {
+   "en": "Floral Melon Pie"
+  },
+  "category": "signature",
+  "tool": "oven",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-melon"
+    ],
+    "grade": "plump"
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-wheat"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-flower"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-strawberry-shortcake",
+  "names": {
+   "en": "Strawberry Shortcake"
+  },
+  "category": "signature",
+  "tool": "oven",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-milk"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-wheat"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-strawberry"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-garden-fresh-pizza",
+  "names": {
+   "en": "Garden Fresh Pizza"
+  },
+  "category": "signature",
+  "tool": "oven",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-mushroom"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-wheat"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-cucumber"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-crispy-stuffed-eggplant",
+  "names": {
+   "en": "Crispy Stuffed Eggplant",
+   "ko": "바삭한 가지 튀김"
+  },
+  "category": "signature",
+  "tool": "oven",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-eggplant"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-meat"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-grain"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-ocean-breeze-pizza",
+  "names": {
+   "en": "Ocean Breeze Pizza"
+  },
+  "category": "signature",
+  "tool": "oven",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-seafood"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-vegetable"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-wheat"
+    ],
+    "grade": "plump"
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-dreamy-miracle-garlic-lobster",
+  "names": {
+   "en": "Dreamy Miracle Garlic Lobster"
+  },
+  "category": "signature",
+  "tool": "oven",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-lobster"
+    ],
+    "grade": "gold"
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-vegetable"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-garlic"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-blueberry-souffle",
+  "names": {
+   "en": "Blueberry Souffle"
+  },
+  "category": "signature",
+  "tool": "oven",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-blueberry"
+    ],
+    "grade": "plump"
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-wheat"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-milk"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-cream-cheese-garlic-bun",
+  "names": {
+   "en": "Cream Cheese Garlic Bun"
+  },
+  "category": "signature",
+  "tool": "oven",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-garlic"
+    ],
+    "grade": "plump"
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-grain"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-milk"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-seabreeze-lobster-stew",
+  "names": {
+   "en": "Seabreeze Lobster Stew"
+  },
+  "category": "banquet",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-lobster"
+    ],
+    "grade": "rare"
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-freshwater-fish"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-shellfish"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-mushroom"
+    ]
+   }
+  ],
+  "sources": 2
+ },
+ {
+  "id": "dish-dreamy-coast-seafood-feast",
+  "names": {
+   "en": "Dreamy Coast Seafood Feast"
+  },
+  "category": "banquet",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-shrimp"
+    ],
+    "grade": "gold"
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-fish"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-vegetable"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-mushroom"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-rainbow-fruit-rice-bowl",
+  "names": {
+   "en": "Rainbow Fruit Rice Bowl"
+  },
+  "category": "banquet",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-green-fruit"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-red-fruit"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-yellow-fruit"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-grain"
+    ],
+    "grade": "plump"
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-dreamy-ruby-and-emerald-fish-feast",
+  "names": {
+   "en": "Dreamy Ruby & Emerald Fish Feast"
+  },
+  "category": "banquet",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-freshwater-fish"
+    ],
+    "grade": "gold"
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-green-vegetable"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-red-vegetable"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-grannys-veggie-fried-rice",
+  "names": {
+   "en": "Granny's Veggie Fried Rice"
+  },
+  "category": "banquet",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-carrot"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-tomato"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-cabbage"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-grain"
+    ],
+    "grade": "plump"
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-dreamy-fresh-catch-sushi",
+  "names": {
+   "en": "Dreamy Fresh-Catch Sushi"
+  },
+  "category": "banquet",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-fish"
+    ],
+    "grade": "gold"
+   },
+   {
+    "qty": 2,
+    "any": [
+     "ing-rice"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-vegetable"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-dreamy-urchin-jungle-feast",
+  "names": {
+   "en": "Dreamy Urchin Jungle Feast"
+  },
+  "category": "banquet",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-vegetable"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-fruit"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-potato"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-sea-urchin"
+    ],
+    "grade": "gold"
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-dreamy-chili-garlic-crab-pot",
+  "names": {
+   "en": "Dreamy Chili-Garlic Crab Pot"
+  },
+  "category": "banquet",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-garlic"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-pepper"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-meat"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-crab"
+    ],
+    "grade": "gold"
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-rice-cake-noodles-with-veggies-and-mushrooms",
+  "names": {
+   "en": "Rice Cake Noodles with Veggies & Mushrooms"
+  },
+  "category": "banquet",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-wheat"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-rice"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-mushroom"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-vegetable"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-dreamy-carrot-borscht",
+  "names": {
+   "en": "Dreamy Carrot Borscht"
+  },
+  "category": "banquet",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-potato"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-tomato"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-meat"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-carrot"
+    ],
+    "grade": "gold"
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-dreamy-eggplant-meatball-feast",
+  "names": {
+   "en": "Dreamy Eggplant Meatball Feast"
+  },
+  "category": "banquet",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-meat"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-eggplant"
+    ],
+    "grade": "gold"
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-mushroom"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-bamboo-shoot"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-dreamy-golden-fried-rice",
+  "names": {
+   "en": "Dreamy Golden Fried Rice"
+  },
+  "category": "banquet",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-meat"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-egg"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-vegetable"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-rice"
+    ],
+    "grade": "gold"
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-dreamy-cabbage-spring-rolls",
+  "names": {
+   "en": "Dreamy Cabbage Spring Rolls"
+  },
+  "category": "banquet",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 2,
+    "any": [
+     "ing-meat"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-vegetable"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-cabbage"
+    ],
+    "grade": "gold"
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-dreamy-volcano-seafood-rice",
+  "names": {
+   "en": "Dreamy Volcano Seafood Rice"
+  },
+  "category": "banquet",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-seafood"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-vegetable"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-rice"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-pepper"
+    ],
+    "grade": "gold"
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-dreamy-all-in-one-taco",
+  "names": {
+   "en": "Dreamy All-in-One Taco"
+  },
+  "category": "banquet",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-shrimp"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-meat"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-vegetable"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-corn"
+    ],
+    "grade": "gold"
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-dreamy-light-salad",
+  "names": {
+   "en": "Dreamy Light Salad"
+  },
+  "category": "banquet",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-pepper"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-shrimp"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-egg"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-cucumber"
+    ],
+    "grade": "gold"
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-dreamy-tomato-noodle-soup",
+  "names": {
+   "en": "Dreamy Tomato Noodle Soup"
+  },
+  "category": "banquet",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-garlic"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-wheat"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-milk"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-tomato"
+    ],
+    "grade": "gold"
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-orchard-party-no-1",
+  "names": {
+   "en": "Orchard Party No. 1"
+  },
+  "category": "banquet",
+  "tool": "blender",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-mango"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-plum"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-avocado"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-apple"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-dreamy-passionfruit-splash",
+  "names": {
+   "en": "Dreamy Passionfruit Splash"
+  },
+  "category": "banquet",
+  "tool": "blender",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-passion-fruit"
+    ],
+    "grade": "gold"
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-mango"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-melon"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-blueberry"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-dreamy-melonberry-juice",
+  "names": {
+   "en": "Dreamy Melonberry Juice"
+  },
+  "category": "banquet",
+  "tool": "blender",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-melon"
+    ],
+    "grade": "gold"
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-strawberry"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-apple"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-blueberry"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-dreamy-shellfish-and-seafood-platter",
+  "names": {
+   "en": "Dreamy Shellfish & Seafood Platter"
+  },
+  "category": "banquet",
+  "tool": "oven",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-lobster"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-mushroom"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-crab"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-shellfish"
+    ],
+    "grade": "gold"
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-dreamy-grilled-shrimp-with-fruit",
+  "names": {
+   "en": "Dreamy Grilled Shrimp with Fruit"
+  },
+  "category": "banquet",
+  "tool": "oven",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-fruit"
+    ],
+    "grade": "gold"
+   },
+   {
+    "qty": 2,
+    "any": [
+     "ing-shrimp"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-fruity-rice-cake-trio",
+  "names": {
+   "en": "Fruity Rice Cake Trio"
+  },
+  "category": "banquet",
+  "tool": "oven",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-grain"
+    ],
+    "grade": "plump"
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-green-fruit"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-red-fruit"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-yellow-fruit"
+    ]
+   }
+  ],
+  "sources": 3,
+  "conflict": "Game-M: Rare Rice"
+ },
+ {
+  "id": "dish-tricolor-veggie-rice-bake",
+  "names": {
+   "en": "Tricolor Veggie Rice Bake"
+  },
+  "category": "banquet",
+  "tool": "oven",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-grain"
+    ],
+    "grade": "plump"
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-green-vegetable"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-red-vegetable"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-yellow-vegetable"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-seasonal-veggie-bbq-party",
+  "names": {
+   "en": "Seasonal Veggie BBQ Party"
+  },
+  "category": "banquet",
+  "tool": "oven",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-potato"
+    ],
+    "grade": "plump"
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-corn"
+    ],
+    "grade": "plump"
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-tomato"
+    ],
+    "grade": "plump"
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-carrot"
+    ],
+    "grade": "plump"
+   }
+  ],
+  "sources": 3,
+  "conflict": "Game-M: Cucumber instead of Corn"
+ },
+ {
+  "id": "dish-dreamy-strawberry-shortcake",
+  "names": {
+   "en": "Dreamy Strawberry Shortcake"
+  },
+  "category": "banquet",
+  "tool": "oven",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-egg"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-milk"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-wheat"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-strawberry"
+    ],
+    "grade": "gold"
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-dreamy-cottage-pie",
+  "names": {
+   "en": "Dreamy Cottage Pie"
+  },
+  "category": "banquet",
+  "tool": "oven",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-milk"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-grain"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-meat"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-potato"
+    ],
+    "grade": "gold"
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-dreamy-pineapple-lava-tart",
+  "names": {
+   "en": "Dreamy Pineapple Lava Tart"
+  },
+  "category": "banquet",
+  "tool": "oven",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-egg"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-milk"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-wheat"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-pineapple"
+    ],
+    "grade": "gold"
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-dreamy-dragon-lava-cake",
+  "names": {
+   "en": "Dreamy Dragon Lava Cake"
+  },
+  "category": "banquet",
+  "tool": "oven",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-wheat"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-milk"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-egg"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-dragon-fruit"
+    ],
+    "grade": "gold"
+   }
+  ],
+  "sources": 3,
+  "conflict": "GameRant: no grade on Dragon Fruit"
+ },
+ {
+  "id": "dish-dreamy-wheatstack-burger",
+  "names": {
+   "en": "Dreamy Wheatstack Burger"
+  },
+  "category": "banquet",
+  "tool": "oven",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-cabbage"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-egg"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-meat"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-wheat"
+    ],
+    "grade": "gold"
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-dreamy-minced-garlic-seafood-platter",
+  "names": {
+   "en": "Dreamy Minced Garlic Seafood Platter"
+  },
+  "category": "banquet",
+  "tool": "oven",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-lobster"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-crab"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-seafood"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-garlic"
+    ],
+    "grade": "gold"
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-dreamy-stargazy-blueberry-pie",
+  "names": {
+   "en": "Dreamy Stargazy Blueberry Pie"
+  },
+  "category": "banquet",
+  "tool": "oven",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-fish"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-wheat"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-shellfish"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-blueberry"
+    ],
+    "grade": "gold"
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-bamboo-apple-slushie",
+  "names": {
+   "en": "Bamboo Apple Slushie",
+   "ko": "대나무 사과 슬러시"
+  },
+  "category": "secret",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-bamboo-shoot"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-fruit"
+    ],
+    "grade": "plump"
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-kabuto-rice-bun",
+  "names": {
+   "en": "Kabuto Rice Bun"
+  },
+  "category": "secret",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-rice"
+    ],
+    "grade": "plump"
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-fruit"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-bbq-meatshrooms",
+  "names": {
+   "en": "BBQ Meatshrooms"
+  },
+  "category": "secret",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-mushroom"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-seafood"
+    ],
+    "grade": "rare"
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-caterpillar-fungus-herbal-remedy",
+  "names": {
+   "en": "Caterpillar Fungus Herbal Remedy"
+  },
+  "category": "secret",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-mushroom"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-bamboo-shoot"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-vegetable"
+    ],
+    "grade": "plump"
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-carapulcra-stew",
+  "names": {
+   "en": "Carapulcra Stew"
+  },
+  "category": "secret",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-animal"
+    ],
+    "grade": "rare"
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-grain"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-waffle-fruit-tea",
+  "names": {
+   "en": "Waffle Fruit Tea"
+  },
+  "category": "secret",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-wheat"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-apple"
+    ]
+   }
+  ],
+  "sources": 3,
+  "conflict": "Game-M: Fruit instead of Apple"
+ },
+ {
+  "id": "dish-spring-revel-dumplings",
+  "names": {
+   "en": "Spring Revel Dumplings"
+  },
+  "category": "secret",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-grain"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-fish"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-spring-revel-tangyuan",
+  "names": {
+   "en": "Spring Revel Tangyuan"
+  },
+  "category": "secret",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 2,
+    "any": [
+     "ing-rice"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-baa-rilliant-cake",
+  "names": {
+   "en": "Baa-rilliant Cake"
+  },
+  "category": "secret",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-apple"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-rice"
+    ]
+   }
+  ],
+  "sources": 3,
+  "conflict": "Game-M: Fruit instead of Apple"
+ },
+ {
+  "id": "dish-net-fortune-braised-fish",
+  "names": {
+   "en": "Net Fortune Braised Fish"
+  },
+  "category": "secret",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-fish"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-rice"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-di-san-xian",
+  "names": {
+   "en": "Di San Xian"
+  },
+  "category": "secret",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-eggplant"
+    ],
+    "grade": "plump"
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-potato"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-pepper"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-citrus-peach-bun",
+  "names": {
+   "en": "Citrus Peach Bun"
+  },
+  "category": "secret",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-wheat"
+    ],
+    "grade": "plump"
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-yellow-fruit"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-pandan-peach-bun",
+  "names": {
+   "en": "Pandan Peach Bun"
+  },
+  "category": "secret",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-wheat"
+    ],
+    "grade": "plump"
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-green-fruit"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-blueberry-peach-bun",
+  "names": {
+   "en": "Blueberry Peach Bun"
+  },
+  "category": "secret",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-wheat"
+    ],
+    "grade": "plump"
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-blue-fruit"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-tidal-wave-yogurt",
+  "names": {
+   "en": "Tidal Wave Yogurt"
+  },
+  "category": "secret",
+  "tool": "blender",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-fruit"
+    ],
+    "grade": "plump"
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-shellfish"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-glistening-fruit-pie",
+  "names": {
+   "en": "Glistening Fruit Pie"
+  },
+  "category": "secret",
+  "tool": "oven",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-wheat"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-milk"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-fruit"
+    ],
+    "grade": "plump"
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-campfire-grilled-fish",
+  "names": {
+   "en": "Campfire-Grilled Fish"
+  },
+  "category": "secret",
+  "tool": "oven",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-fish"
+    ],
+    "grade": "rare"
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-fish"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-cloudlet-cookies",
+  "names": {
+   "en": "Cloudlet Cookies"
+  },
+  "category": "secret",
+  "tool": "oven",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-wheat"
+    ],
+    "grade": "plump"
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-milk"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-fruit-fiesta-donut",
+  "names": {
+   "en": "Fruit Fiesta Donut"
+  },
+  "category": "secret",
+  "tool": "oven",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-wheat"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-fruit"
+    ],
+    "grade": "plump"
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-crimson-tassel-peach-bun",
+  "names": {
+   "en": "Crimson Tassel Peach Bun"
+  },
+  "category": "secret",
+  "tool": "oven",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-wheat"
+    ],
+    "grade": "plump"
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-red-fruit"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-strawberry-mousse-cake",
+  "names": {
+   "en": "Strawberry Mousse Cake"
+  },
+  "category": "secret",
+  "tool": "oven",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-strawberry"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-wheat"
+    ],
+    "grade": "plump"
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-milk"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-fruit"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-sunny-pineapple-cake",
+  "names": {
+   "en": "Sunny Pineapple Cake"
+  },
+  "category": "secret",
+  "tool": "oven",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-pineapple"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-wheat"
+    ],
+    "grade": "plump"
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-milk"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-fruit"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-golden-wheat-cake",
+  "names": {
+   "en": "Golden Wheat Cake"
+  },
+  "category": "secret",
+  "tool": "oven",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-wheat"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-wheat"
+    ],
+    "grade": "plump"
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-milk"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-fruit"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-gingerbread-cookie",
+  "names": {
+   "en": "Gingerbread Cookie"
+  },
+  "category": "secret",
+  "tool": "oven",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-egg"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-milk"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-wheat"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-celebration-cake",
+  "names": {
+   "en": "Celebration Cake"
+  },
+  "category": "secret",
+  "tool": "oven",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-fruit"
+    ]
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-grain"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-homestyle-claypot-medley",
+  "names": {
+   "en": "Homestyle Claypot Medley"
+  },
+  "category": "free",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 2,
+    "any": [
+     "ing-plant",
+     "ing-animal"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-rare-claypot-medley",
+  "names": {
+   "en": "Rare Claypot Medley"
+  },
+  "category": "free",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-plant",
+     "ing-animal"
+    ],
+    "grade": "plump"
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-plant",
+     "ing-animal"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-dreamy-claypot-medley",
+  "names": {
+   "en": "Dreamy Claypot Medley"
+  },
+  "category": "free",
+  "tool": "pot",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-plant",
+     "ing-animal"
+    ],
+    "grade": "gold"
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-plant",
+     "ing-animal"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-homestyle-blend",
+  "names": {
+   "en": "Homestyle Blend"
+  },
+  "category": "free",
+  "tool": "blender",
+  "ingredients": [
+   {
+    "qty": 2,
+    "any": [
+     "ing-plant",
+     "ing-animal"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-rare-blend",
+  "names": {
+   "en": "Rare Blend"
+  },
+  "category": "free",
+  "tool": "blender",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-plant",
+     "ing-animal"
+    ],
+    "grade": "plump"
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-plant",
+     "ing-animal"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-dreamy-blend",
+  "names": {
+   "en": "Dreamy Blend"
+  },
+  "category": "free",
+  "tool": "blender",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-plant",
+     "ing-animal"
+    ],
+    "grade": "gold"
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-plant",
+     "ing-animal"
+    ]
+   }
+  ],
+  "sources": 3
+ },
+ {
+  "id": "dish-homestyle-mixed-grill",
+  "names": {
+   "en": "Homestyle Mixed Grill"
+  },
+  "category": "free",
+  "tool": "oven",
+  "ingredients": [
+   {
+    "qty": 2,
+    "any": [
+     "ing-plant",
+     "ing-animal"
+    ]
+   }
+  ],
+  "sources": 2
+ },
+ {
+  "id": "dish-rare-mixed-grill",
+  "names": {
+   "en": "Rare Mixed Grill"
+  },
+  "category": "free",
+  "tool": "oven",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-plant",
+     "ing-animal"
+    ],
+    "grade": "plump"
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-plant",
+     "ing-animal"
+    ]
+   }
+  ],
+  "sources": 2
+ },
+ {
+  "id": "dish-dreamy-mixed-grill",
+  "names": {
+   "en": "Dreamy Mixed Grill"
+  },
+  "category": "free",
+  "tool": "oven",
+  "ingredients": [
+   {
+    "qty": 1,
+    "any": [
+     "ing-plant",
+     "ing-animal"
+    ],
+    "grade": "gold"
+   },
+   {
+    "qty": 1,
+    "any": [
+     "ing-plant",
+     "ing-animal"
+    ]
+   }
+  ],
+  "sources": 2
+ }
+]

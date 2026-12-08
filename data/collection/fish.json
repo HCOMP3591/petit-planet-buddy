@@ -1,0 +1,2722 @@
+[
+ {
+  "id": "fish-golden-threadfin-bream",
+  "names": {
+   "en": "Golden Threadfin Bream",
+   "ko": "실꼬리돔"
+  },
+  "habitat": "sea",
+  "region": "all",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "common",
+  "price": [
+   16,
+   18,
+   21
+  ],
+  "size": "16-32",
+  "sources": 2
+ },
+ {
+  "id": "fish-blackspot-tuskfish",
+  "names": {
+   "en": "Blackspot Tuskfish",
+   "ko": "검은점호박돔"
+  },
+  "habitat": "sea",
+  "region": "all",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "stellar",
+  "price": [
+   197,
+   217,
+   256
+  ],
+  "size": "36-72",
+  "sources": 2
+ },
+ {
+  "id": "fish-silver-pomfret",
+  "names": {
+   "en": "Silver Pomfret",
+   "ko": "병어"
+  },
+  "habitat": "sea",
+  "region": "all",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "common",
+  "price": [
+   16,
+   18,
+   21
+  ],
+  "size": "20-40",
+  "sources": 2
+ },
+ {
+  "id": "fish-longtail-butterfly-ray",
+  "names": {
+   "en": "Longtail Butterfly Ray",
+   "ko": "긴꼬리나비가오리"
+  },
+  "habitat": "sea",
+  "region": "all",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "stellar",
+  "price": [
+   177,
+   195,
+   230
+  ],
+  "size": "75-150",
+  "sources": 2
+ },
+ {
+  "id": "fish-regal-tang",
+  "names": {
+   "en": "Regal Tang",
+   "ko": "남양쥐돔"
+  },
+  "habitat": "sea",
+  "region": "all",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "rare",
+  "price": [
+   44,
+   48,
+   57
+  ],
+  "size": "8-16",
+  "sources": 2
+ },
+ {
+  "id": "fish-blue-blanquillo",
+  "names": {
+   "en": "Blue Blanquillo"
+  },
+  "habitat": "sea",
+  "region": "all",
+  "time": "night",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "rare",
+  "price": [
+   31,
+   34,
+   40
+  ],
+  "size": "20-40",
+  "sources": 2
+ },
+ {
+  "id": "fish-moonfish",
+  "names": {
+   "en": "Moonfish",
+   "ko": "문피시"
+  },
+  "habitat": "sea",
+  "region": "all",
+  "time": "night",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "stellar",
+  "price": [
+   189,
+   208,
+   246
+  ],
+  "size": "110-209",
+  "sources": 2
+ },
+ {
+  "id": "fish-emperor-angelfish",
+  "names": {
+   "en": "Emperor Angelfish"
+  },
+  "habitat": "sea",
+  "region": "all",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "rare",
+  "price": [
+   37,
+   41,
+   48
+  ],
+  "size": "20-40",
+  "sources": 2
+ },
+ {
+  "id": "fish-large-yellow-croaker",
+  "names": {
+   "en": "Large Yellow Croaker"
+  },
+  "habitat": "sea",
+  "region": "all",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "rare",
+  "price": [
+   38,
+   42,
+   49
+  ],
+  "size": "36-72",
+  "sources": 2
+ },
+ {
+  "id": "fish-sardine",
+  "names": {
+   "en": "Sardine"
+  },
+  "habitat": "sea",
+  "region": "all",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "common",
+  "price": [
+   15,
+   17,
+   19
+  ],
+  "size": "3-5",
+  "sources": 2
+ },
+ {
+  "id": "fish-pink-square-anthias",
+  "names": {
+   "en": "Pink Square Anthias"
+  },
+  "habitat": "sea",
+  "region": "hexia",
+  "time": "night",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "rare",
+  "price": [
+   45,
+   50,
+   58
+  ],
+  "size": "8-16",
+  "sources": 2
+ },
+ {
+  "id": "fish-ornate-angelfish",
+  "names": {
+   "en": "Ornate Angelfish"
+  },
+  "habitat": "sea",
+  "region": "all",
+  "time": "day",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "stellar",
+  "price": [
+   189,
+   208,
+   246
+  ],
+  "size": "8-16",
+  "sources": 2
+ },
+ {
+  "id": "fish-bluelined-angelfish",
+  "names": {
+   "en": "Bluelined Angelfish"
+  },
+  "habitat": "sea",
+  "region": "hexia",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "common",
+  "price": [
+   16,
+   18,
+   21
+  ],
+  "size": "20-40",
+  "sources": 2
+ },
+ {
+  "id": "fish-bay-salmon",
+  "names": {
+   "en": "Bay Salmon"
+  },
+  "habitat": "sea",
+  "region": "all",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "common",
+  "price": [
+   14,
+   15,
+   18
+  ],
+  "size": "36-72",
+  "sources": 2
+ },
+ {
+  "id": "fish-small-yellow-croaker",
+  "names": {
+   "en": "Small Yellow Croaker"
+  },
+  "habitat": "sea",
+  "region": "islet",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "common",
+  "price": [
+   16,
+   18,
+   21
+  ],
+  "size": "12-24",
+  "sources": 2
+ },
+ {
+  "id": "fish-blue-trim-parrotfish",
+  "names": {
+   "en": "Blue Trim Parrotfish"
+  },
+  "habitat": "sea",
+  "region": "islet",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "rare",
+  "price": [
+   37,
+   41,
+   48
+  ],
+  "size": "36-72",
+  "sources": 2
+ },
+ {
+  "id": "fish-red-breasted-wrasse",
+  "names": {
+   "en": "Red-Breasted Wrasse"
+  },
+  "habitat": "sea",
+  "region": "islet",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "rare",
+  "price": [
+   40,
+   44,
+   52
+  ],
+  "size": "16-32",
+  "sources": 2
+ },
+ {
+  "id": "fish-royal-angelfish",
+  "names": {
+   "en": "Royal Angelfish"
+  },
+  "habitat": "sea",
+  "region": "islet",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "rare",
+  "price": [
+   37,
+   41,
+   48
+  ],
+  "size": "20-40",
+  "sources": 2
+ },
+ {
+  "id": "fish-leopard-whipray",
+  "names": {
+   "en": "Leopard Whipray"
+  },
+  "habitat": "sea",
+  "region": "islet",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "stellar",
+  "price": [
+   122,
+   134,
+   159
+  ],
+  "size": "75-150",
+  "sources": 2
+ },
+ {
+  "id": "fish-blue-tang",
+  "names": {
+   "en": "Blue Tang"
+  },
+  "habitat": "sea",
+  "region": "islet",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "rare",
+  "price": [
+   44,
+   48,
+   57
+  ],
+  "size": "8-16",
+  "sources": 2
+ },
+ {
+  "id": "fish-anchovy",
+  "names": {
+   "en": "Anchovy"
+  },
+  "habitat": "sea",
+  "region": "taffeh",
+  "time": "day",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "common",
+  "price": [
+   16,
+   18,
+   21
+  ],
+  "size": "3-5",
+  "sources": 2
+ },
+ {
+  "id": "fish-red-hind",
+  "names": {
+   "en": "Red Hind"
+  },
+  "habitat": "sea",
+  "region": "taffeh",
+  "time": "night",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "rare",
+  "price": [
+   36,
+   40,
+   47
+  ],
+  "size": "36-72",
+  "sources": 2
+ },
+ {
+  "id": "fish-four-line-wrasse",
+  "names": {
+   "en": "Four-Line Wrasse"
+  },
+  "habitat": "sea",
+  "region": "islet",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "rare",
+  "price": [
+   38,
+   42,
+   49
+  ],
+  "size": "3-5",
+  "sources": 2
+ },
+ {
+  "id": "fish-yellowfin-tuna",
+  "names": {
+   "en": "Yellowfin Tuna"
+  },
+  "habitat": "sea",
+  "region": "islet",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "stellar",
+  "price": [
+   180,
+   198,
+   234
+  ],
+  "size": "60-120",
+  "sources": 2
+ },
+ {
+  "id": "fish-rainbow-parrotfish",
+  "names": {
+   "en": "Rainbow Parrotfish"
+  },
+  "habitat": "sea",
+  "region": "islet",
+  "time": "day",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "stellar",
+  "price": [
+   168,
+   185,
+   218
+  ],
+  "size": "36-72",
+  "sources": 2
+ },
+ {
+  "id": "fish-whiptail-stingray",
+  "names": {
+   "en": "Whiptail Stingray"
+  },
+  "habitat": "sea",
+  "region": "islet",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "stellar",
+  "price": [
+   180,
+   198,
+   234
+  ],
+  "size": "75-150",
+  "sources": 2
+ },
+ {
+  "id": "fish-yellow-boxfish",
+  "names": {
+   "en": "Yellow Boxfish"
+  },
+  "habitat": "sea",
+  "region": "all",
+  "time": "day",
+  "weather": "rain",
+  "seasons": [],
+  "rarity": "rare",
+  "price": [
+   38,
+   42,
+   49
+  ],
+  "size": "6-10",
+  "sources": 2
+ },
+ {
+  "id": "fish-milkfish",
+  "names": {
+   "en": "Milkfish"
+  },
+  "habitat": "sea",
+  "region": "all",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "common",
+  "price": [
+   16,
+   18,
+   21
+  ],
+  "size": "12-24",
+  "sources": 2
+ },
+ {
+  "id": "fish-clownfish",
+  "names": {
+   "en": "Clownfish"
+  },
+  "habitat": "sea",
+  "region": "all",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "rare",
+  "price": [
+   36,
+   40,
+   47
+  ],
+  "size": "1.5-2.5",
+  "sources": 2
+ },
+ {
+  "id": "fish-barred-spinefoot",
+  "names": {
+   "en": "Barred Spinefoot"
+  },
+  "habitat": "sea",
+  "region": "all",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "rare",
+  "price": [
+   40,
+   44,
+   52
+  ],
+  "size": "20-40",
+  "sources": 2
+ },
+ {
+  "id": "fish-giant-bluefin-tuna",
+  "names": {
+   "en": "Giant Bluefin Tuna"
+  },
+  "habitat": "sea",
+  "region": "islet",
+  "time": "night",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "stellar",
+  "price": [
+   185,
+   204,
+   240
+  ],
+  "size": "100-190",
+  "sources": 2
+ },
+ {
+  "id": "fish-fairy-basslet",
+  "names": {
+   "en": "Fairy Basslet"
+  },
+  "habitat": "sea",
+  "region": "islet",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "stellar",
+  "price": [
+   180,
+   198,
+   234
+  ],
+  "size": "3-5",
+  "sources": 2
+ },
+ {
+  "id": "fish-turbot",
+  "names": {
+   "en": "Turbot"
+  },
+  "habitat": "sea",
+  "region": "islet",
+  "time": "night",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "common",
+  "price": [
+   14,
+   15,
+   18
+  ],
+  "size": "16-32",
+  "sources": 2
+ },
+ {
+  "id": "fish-gray-angelfish",
+  "names": {
+   "en": "Gray Angelfish"
+  },
+  "habitat": "sea",
+  "region": "islet",
+  "time": "night",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "common",
+  "price": [
+   17,
+   19,
+   22
+  ],
+  "size": "20-40",
+  "sources": 2
+ },
+ {
+  "id": "fish-largetooth-flounder",
+  "names": {
+   "en": "Largetooth Flounder"
+  },
+  "habitat": "sea",
+  "region": "islet",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "common",
+  "price": [
+   14,
+   15,
+   18
+  ],
+  "size": "16-32",
+  "sources": 2
+ },
+ {
+  "id": "fish-unicorn-sole",
+  "names": {
+   "en": "Unicorn Sole"
+  },
+  "habitat": "sea",
+  "region": "islet",
+  "time": "night",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "rare",
+  "price": [
+   33,
+   36,
+   43
+  ],
+  "size": "16-32",
+  "sources": 2
+ },
+ {
+  "id": "fish-orangeback-fairy-wrasse",
+  "names": {
+   "en": "Orangeback Fairy-Wrasse"
+  },
+  "habitat": "sea",
+  "region": "hexia",
+  "time": "any",
+  "weather": "any",
+  "seasons": [
+   "winter",
+   "spring"
+  ],
+  "rarity": "stellar",
+  "price": null,
+  "size": "3-5",
+  "sources": 2
+ },
+ {
+  "id": "fish-cod",
+  "names": {
+   "en": "Cod"
+  },
+  "habitat": "sea",
+  "region": "all",
+  "time": "any",
+  "weather": "snow",
+  "seasons": [
+   "winter"
+  ],
+  "rarity": "rare",
+  "price": null,
+  "size": "36-72",
+  "sources": 2
+ },
+ {
+  "id": "fish-seagrass-wrasse",
+  "names": {
+   "en": "Seagrass Wrasse"
+  },
+  "habitat": "sea",
+  "region": "taffeh",
+  "time": "night",
+  "weather": "any",
+  "seasons": [
+   "winter",
+   "spring"
+  ],
+  "rarity": "stellar",
+  "price": [
+   184,
+   202,
+   239
+  ],
+  "size": "3-5",
+  "sources": 2
+ },
+ {
+  "id": "fish-yellowfin-seabream",
+  "names": {
+   "en": "Yellowfin Seabream"
+  },
+  "habitat": "sea",
+  "region": "all",
+  "time": "any",
+  "weather": "any",
+  "seasons": [
+   "winter"
+  ],
+  "rarity": "common",
+  "price": [
+   15,
+   17,
+   19
+  ],
+  "size": "8-16",
+  "sources": 2
+ },
+ {
+  "id": "fish-ocean-sunfish",
+  "names": {
+   "en": "Ocean Sunfish"
+  },
+  "habitat": "sea",
+  "region": "all",
+  "time": "any",
+  "weather": "snow",
+  "seasons": [
+   "winter"
+  ],
+  "rarity": "stellar",
+  "price": null,
+  "size": "120-216",
+  "sources": 2
+ },
+ {
+  "id": "fish-tiger-puffer",
+  "names": {
+   "en": "Tiger Puffer"
+  },
+  "habitat": "sea",
+  "region": "hexia",
+  "time": "night",
+  "weather": "any",
+  "seasons": [
+   "winter",
+   "spring"
+  ],
+  "rarity": "rare",
+  "price": null,
+  "size": "16-32",
+  "sources": 2
+ },
+ {
+  "id": "fish-snowflake-moray",
+  "names": {
+   "en": "Snowflake Moray"
+  },
+  "habitat": "sea",
+  "region": "all",
+  "time": "night",
+  "weather": "any",
+  "seasons": [
+   "winter"
+  ],
+  "rarity": "rare",
+  "price": [
+   34
+  ],
+  "size": "60-120",
+  "sources": 2
+ },
+ {
+  "id": "fish-pinktail-triggerfish",
+  "names": {
+   "en": "Pinktail Triggerfish"
+  },
+  "habitat": "sea",
+  "region": "snowfall",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "common",
+  "price": [
+   16,
+   18,
+   21
+  ],
+  "size": "8-16",
+  "sources": 1
+ },
+ {
+  "id": "fish-brown-marbled-grouper",
+  "names": {
+   "en": "Brown-Marbled Grouper"
+  },
+  "habitat": "sea",
+  "region": "snowfall",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "common",
+  "price": [
+   20,
+   22,
+   26
+  ],
+  "size": "60-120",
+  "sources": 1
+ },
+ {
+  "id": "fish-yellowback-demoiselle",
+  "names": {
+   "en": "Yellowback Demoiselle"
+  },
+  "habitat": "sea",
+  "region": "all",
+  "time": "any",
+  "weather": "any",
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "rarity": "common",
+  "price": [
+   16,
+   18,
+   21
+  ],
+  "size": "3-5",
+  "sources": 2
+ },
+ {
+  "id": "fish-round-ribbontail-ray",
+  "names": {
+   "en": "Round Ribbontail Ray"
+  },
+  "habitat": "sea",
+  "region": "snowfall",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "stellar",
+  "price": [
+   190,
+   209,
+   247
+  ],
+  "size": "75-150",
+  "sources": 1
+ },
+ {
+  "id": "fish-peacock-flounder",
+  "names": {
+   "en": "Peacock Flounder"
+  },
+  "habitat": "sea",
+  "region": "snowfall",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "stellar",
+  "price": [
+   166,
+   183,
+   216
+  ],
+  "size": "30-60",
+  "sources": 1
+ },
+ {
+  "id": "fish-bluefin-tuna",
+  "names": {
+   "en": "Bluefin Tuna"
+  },
+  "habitat": "sea",
+  "region": "snowfall",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "stellar",
+  "price": [
+   220,
+   242,
+   286
+  ],
+  "size": "100-190",
+  "sources": 1
+ },
+ {
+  "id": "fish-sheepshead-wrasse",
+  "names": {
+   "en": "Sheepshead Wrasse"
+  },
+  "habitat": "sea",
+  "region": "snowfall",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "stellar",
+  "price": [
+   192,
+   211,
+   250
+  ],
+  "size": "110-209",
+  "sources": 1
+ },
+ {
+  "id": "fish-peppermint-angelfish",
+  "names": {
+   "en": "Peppermint Angelfish"
+  },
+  "habitat": "sea",
+  "region": "hexia",
+  "time": "day",
+  "weather": "any",
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "rarity": "stellar",
+  "price": [
+   190,
+   209,
+   247
+  ],
+  "size": "6-10",
+  "sources": 2
+ },
+ {
+  "id": "fish-bluecheek-butterflyfish",
+  "names": {
+   "en": "Bluecheek Butterflyfish"
+  },
+  "habitat": "sea",
+  "region": "taffeh",
+  "time": "any",
+  "weather": "any",
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "rarity": "stellar",
+  "price": [
+   156,
+   172,
+   203
+  ],
+  "size": "20-40",
+  "sources": 2
+ },
+ {
+  "id": "fish-black-saddled-coral-grouper",
+  "names": {
+   "en": "Black-Saddled Coral Grouper"
+  },
+  "habitat": "sea",
+  "region": "all",
+  "time": "any",
+  "weather": "any",
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "rarity": "stellar",
+  "price": [
+   168,
+   172,
+   211
+  ],
+  "size": "8-16",
+  "sources": 2
+ },
+ {
+  "id": "fish-smallscale-toothfish",
+  "names": {
+   "en": "Smallscale Toothfish"
+  },
+  "habitat": "sea",
+  "region": "taffeh",
+  "time": "day",
+  "weather": "any",
+  "seasons": [
+   "winter",
+   "spring"
+  ],
+  "rarity": "rare",
+  "price": [
+   34
+  ],
+  "size": "36-72",
+  "sources": 2
+ },
+ {
+  "id": "fish-red-stingray",
+  "names": {
+   "en": "Red Stingray"
+  },
+  "habitat": "sea",
+  "region": "all",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "rare",
+  "price": [
+   36,
+   40
+  ],
+  "size": "60-95",
+  "sources": 2
+ },
+ {
+  "id": "fish-leopard-coral-grouper",
+  "names": {
+   "en": "Leopard Coral Grouper"
+  },
+  "habitat": "sea",
+  "region": "all",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "rare",
+  "price": [
+   33,
+   36
+  ],
+  "size": "8-16",
+  "sources": 2
+ },
+ {
+  "id": "fish-king-salmon",
+  "names": {
+   "en": "King Salmon"
+  },
+  "habitat": "sea",
+  "region": "snowfall",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "rare",
+  "price": [
+   38,
+   42,
+   49
+  ],
+  "size": "36-72",
+  "sources": 1
+ },
+ {
+  "id": "fish-orangeside-triggerfish",
+  "names": {
+   "en": "Orangeside Triggerfish"
+  },
+  "habitat": "sea",
+  "region": "snowfall",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "rare",
+  "price": [
+   39,
+   43,
+   51
+  ],
+  "size": "8-16",
+  "sources": 1
+ },
+ {
+  "id": "fish-half-and-half-chromis",
+  "names": {
+   "en": "Half-And-Half Chromis"
+  },
+  "habitat": "sea",
+  "region": "snowfall",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "rare",
+  "price": [
+   37,
+   41,
+   48
+  ],
+  "size": "3-5",
+  "sources": 1
+ },
+ {
+  "id": "fish-leopard-flounder",
+  "names": {
+   "en": "Leopard Flounder"
+  },
+  "habitat": "sea",
+  "region": "snowfall",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "rare",
+  "price": [
+   36,
+   40,
+   47
+  ],
+  "size": "16-32",
+  "sources": 1
+ },
+ {
+  "id": "fish-peacock-sole",
+  "names": {
+   "en": "Peacock Sole"
+  },
+  "habitat": "sea",
+  "region": "snowfall",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "rare",
+  "price": [
+   41,
+   45,
+   53
+  ],
+  "size": "16-32",
+  "sources": 1
+ },
+ {
+  "id": "fish-bluespotted-ribbontail-ray",
+  "names": {
+   "en": "Bluespotted Ribbontail Ray"
+  },
+  "habitat": "sea",
+  "region": "snowfall",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "rare",
+  "price": [
+   38,
+   42,
+   49
+  ],
+  "size": "60-95",
+  "sources": 1
+ },
+ {
+  "id": "fish-whitetail-dascyllus",
+  "names": {
+   "en": "Whitetail Dascyllus"
+  },
+  "habitat": "sea",
+  "region": "all",
+  "time": "day",
+  "weather": "any",
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "rarity": "rare",
+  "price": [
+   38,
+   42,
+   49
+  ],
+  "size": "6-10",
+  "sources": 2
+ },
+ {
+  "id": "fish-golden-pinecone-fish",
+  "names": {
+   "en": "Golden Pinecone Fish"
+  },
+  "habitat": "sea",
+  "region": "hexia",
+  "time": "any",
+  "weather": "any",
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "rarity": "rare",
+  "price": [
+   30,
+   33,
+   39
+  ],
+  "size": "3-5",
+  "sources": 2
+ },
+ {
+  "id": "fish-spiny-hatchetfish",
+  "names": {
+   "en": "Spiny Hatchetfish"
+  },
+  "habitat": "sea",
+  "region": "all",
+  "time": "night",
+  "weather": "any",
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "rarity": "rare",
+  "price": [
+   44,
+   48,
+   57
+  ],
+  "size": "3-5",
+  "sources": 2
+ },
+ {
+  "id": "fish-canary-wrasse",
+  "names": {
+   "en": "Canary Wrasse"
+  },
+  "habitat": "sea",
+  "region": "all",
+  "time": "any",
+  "weather": "any",
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "rarity": "rare",
+  "price": [
+   38,
+   42,
+   49
+  ],
+  "size": "1.5-2.5",
+  "sources": 2
+ },
+ {
+  "id": "fish-leatherjacket-fish",
+  "names": {
+   "en": "Leatherjacket Fish"
+  },
+  "habitat": "sea",
+  "region": "taffeh",
+  "time": "any",
+  "weather": "any",
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "rarity": "rare",
+  "price": [
+   38,
+   42,
+   49
+  ],
+  "size": "36-72",
+  "sources": 2
+ },
+ {
+  "id": "fish-grass-carp",
+  "names": {
+   "en": "Grass Carp"
+  },
+  "habitat": "river",
+  "region": "all",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "common",
+  "price": [
+   14,
+   15,
+   18
+  ],
+  "size": "36-72",
+  "sources": 2
+ },
+ {
+  "id": "fish-mosquitofish",
+  "names": {
+   "en": "Mosquitofish"
+  },
+  "habitat": "river",
+  "region": "all",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "common",
+  "price": [
+   15,
+   16,
+   19
+  ],
+  "size": "1.5-2.5",
+  "sources": 2
+ },
+ {
+  "id": "fish-bluegill",
+  "names": {
+   "en": "Bluegill"
+  },
+  "habitat": "river",
+  "region": "all",
+  "time": "day",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "rare",
+  "price": [
+   36,
+   40,
+   47
+  ],
+  "size": "8-16",
+  "sources": 2
+ },
+ {
+  "id": "fish-black-carp",
+  "names": {
+   "en": "Black Carp"
+  },
+  "habitat": "river",
+  "region": "hexia",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "common",
+  "price": [
+   16,
+   18,
+   21
+  ],
+  "size": "32-72",
+  "sources": 2
+ },
+ {
+  "id": "fish-shadow-bass",
+  "names": {
+   "en": "Shadow Bass"
+  },
+  "habitat": "river",
+  "region": "all",
+  "time": "night",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "rare",
+  "price": [
+   39,
+   43,
+   51
+  ],
+  "size": "8-16",
+  "sources": 2
+ },
+ {
+  "id": "fish-sockeye-salmon",
+  "names": {
+   "en": "Sockeye Salmon"
+  },
+  "habitat": "river",
+  "region": "all",
+  "time": "day",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "stellar",
+  "price": [
+   130,
+   143,
+   169
+  ],
+  "size": "36-72",
+  "sources": 2
+ },
+ {
+  "id": "fish-black-tilapia",
+  "names": {
+   "en": "Black Tilapia"
+  },
+  "habitat": "river",
+  "region": "all",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "common",
+  "price": [
+   14,
+   15,
+   18
+  ],
+  "size": "8-16",
+  "sources": 2
+ },
+ {
+  "id": "fish-red-tilapia",
+  "names": {
+   "en": "Red Tilapia"
+  },
+  "habitat": "river",
+  "region": "islet",
+  "zone": "H83",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "common",
+  "price": [
+   16,
+   18,
+   21
+  ],
+  "size": "8-16",
+  "sources": 2
+ },
+ {
+  "id": "fish-phoenix-barb",
+  "names": {
+   "en": "Phoenix Barb"
+  },
+  "habitat": "river",
+  "region": "islet",
+  "zone": "H83",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "rare",
+  "price": [
+   41,
+   45,
+   53
+  ],
+  "size": "36-72",
+  "sources": 2
+ },
+ {
+  "id": "fish-piranha",
+  "names": {
+   "en": "Piranha"
+  },
+  "habitat": "river",
+  "region": "taffeh",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "common",
+  "price": [
+   16,
+   18,
+   21
+  ],
+  "size": "8-16",
+  "sources": 2
+ },
+ {
+  "id": "fish-orange-blotched-pacu",
+  "names": {
+   "en": "Orange-Blotched Pacu"
+  },
+  "habitat": "river",
+  "region": "islet",
+  "zone": "T31",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "stellar",
+  "price": [
+   183,
+   201,
+   238
+  ],
+  "size": "60-120",
+  "sources": 2
+ },
+ {
+  "id": "fish-hooksnout-carp",
+  "names": {
+   "en": "Hooksnout Carp"
+  },
+  "habitat": "river",
+  "region": "all",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "common",
+  "price": [
+   16,
+   18,
+   21
+  ],
+  "size": "12-24",
+  "sources": 2
+ },
+ {
+  "id": "fish-lights-bitterling",
+  "names": {
+   "en": "Light's Bitterling"
+  },
+  "habitat": "river",
+  "region": "all",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "rare",
+  "price": [
+   36,
+   40,
+   47
+  ],
+  "size": "8-16",
+  "sources": 2
+ },
+ {
+  "id": "fish-river-tonguesole",
+  "names": {
+   "en": "River Tonguesole"
+  },
+  "habitat": "river",
+  "region": "islet",
+  "zone": "H83",
+  "time": "night",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "stellar",
+  "price": [
+   146,
+   161,
+   190
+  ],
+  "size": "16-32",
+  "sources": 2
+ },
+ {
+  "id": "fish-dwarf-snakehead",
+  "names": {
+   "en": "Dwarf Snakehead"
+  },
+  "habitat": "river",
+  "region": "islet",
+  "zone": "H83",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "stellar",
+  "price": [
+   160,
+   176,
+   208
+  ],
+  "size": "30-60",
+  "sources": 2
+ },
+ {
+  "id": "fish-red-striped-perch",
+  "names": {
+   "en": "Red-Striped Perch"
+  },
+  "habitat": "river",
+  "region": "all",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "rare",
+  "price": [
+   38,
+   42,
+   49
+  ],
+  "size": "8-16",
+  "sources": 2
+ },
+ {
+  "id": "fish-spined-loach",
+  "names": {
+   "en": "Spined Loach"
+  },
+  "habitat": "river",
+  "region": "all",
+  "time": "night",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "rare",
+  "price": [
+   33,
+   36,
+   43
+  ],
+  "size": "3-5",
+  "sources": 2
+ },
+ {
+  "id": "fish-electric-yellow-cichlid",
+  "names": {
+   "en": "Electric Yellow Cichlid"
+  },
+  "habitat": "river",
+  "region": "islet",
+  "zone": "T31",
+  "time": "day",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "common",
+  "price": [
+   16,
+   18,
+   21
+  ],
+  "size": "1.5-2.5",
+  "sources": 2
+ },
+ {
+  "id": "fish-hummingbird-tetra",
+  "names": {
+   "en": "Hummingbird Tetra"
+  },
+  "habitat": "river",
+  "region": "islet",
+  "zone": "T31",
+  "time": "day",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "rare",
+  "price": [
+   38,
+   42,
+   49
+  ],
+  "size": "1.5-2.5",
+  "sources": 2
+ },
+ {
+  "id": "fish-royal-tetra",
+  "names": {
+   "en": "Royal Tetra"
+  },
+  "habitat": "river",
+  "region": "islet",
+  "zone": "T31",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "stellar",
+  "price": [
+   161,
+   177,
+   209
+  ],
+  "size": "1.5-2.5",
+  "sources": 2
+ },
+ {
+  "id": "fish-arapaima",
+  "names": {
+   "en": "Arapaima"
+  },
+  "habitat": "river",
+  "region": "taffeh",
+  "time": "any",
+  "weather": "any",
+  "seasons": [
+   "winter",
+   "spring"
+  ],
+  "rarity": "stellar",
+  "price": [
+   153,
+   168
+  ],
+  "size": "100-190",
+  "sources": 2
+ },
+ {
+  "id": "fish-goldfish",
+  "names": {
+   "en": "Goldfish"
+  },
+  "habitat": "river",
+  "region": "all",
+  "time": "any",
+  "weather": "any",
+  "seasons": [
+   "winter"
+  ],
+  "rarity": "common",
+  "price": [
+   17,
+   18
+  ],
+  "size": "8-16",
+  "sources": 2
+ },
+ {
+  "id": "fish-pond-smelt",
+  "names": {
+   "en": "Pond Smelt"
+  },
+  "habitat": "river",
+  "region": "all",
+  "time": "any",
+  "weather": "snow",
+  "seasons": [
+   "winter"
+  ],
+  "rarity": "rare",
+  "price": [
+   38,
+   42
+  ],
+  "size": "3-5",
+  "sources": 2
+ },
+ {
+  "id": "fish-chum-salmon",
+  "names": {
+   "en": "Chum Salmon"
+  },
+  "habitat": "river",
+  "region": "all",
+  "time": "any",
+  "weather": "snow",
+  "seasons": [
+   "winter"
+  ],
+  "rarity": "rare",
+  "price": [
+   33
+  ],
+  "size": "36-72",
+  "sources": 2
+ },
+ {
+  "id": "fish-noodlefish",
+  "names": {
+   "en": "Noodlefish"
+  },
+  "habitat": "river",
+  "region": "snowfall",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "common",
+  "price": [
+   16,
+   18,
+   21
+  ],
+  "size": "3-5",
+  "sources": 1
+ },
+ {
+  "id": "fish-red-garra",
+  "names": {
+   "en": "Red Garra"
+  },
+  "habitat": "river",
+  "region": "snowfall",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "common",
+  "price": [
+   20,
+   22,
+   26
+  ],
+  "size": "1.5-2.5",
+  "sources": 1
+ },
+ {
+  "id": "fish-silver-arowana",
+  "names": {
+   "en": "Silver Arowana"
+  },
+  "habitat": "river",
+  "region": "snowfall",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "stellar",
+  "price": [
+   152,
+   167,
+   198
+  ],
+  "size": "100-190",
+  "sources": 1
+ },
+ {
+  "id": "fish-giant-freshwater-stingray",
+  "names": {
+   "en": "Giant Freshwater Stingray"
+  },
+  "habitat": "river",
+  "region": "snowfall",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "stellar",
+  "price": [
+   173,
+   190,
+   225
+  ],
+  "size": "75-150",
+  "sources": 1
+ },
+ {
+  "id": "fish-zebrafish",
+  "names": {
+   "en": "Zebrafish"
+  },
+  "habitat": "river",
+  "region": "all",
+  "time": "any",
+  "weather": "any",
+  "seasons": [
+   "winter"
+  ],
+  "rarity": "rare",
+  "price": [
+   43,
+   47
+  ],
+  "size": "1.5-2.5",
+  "sources": 2
+ },
+ {
+  "id": "fish-whitespotted-pike",
+  "names": {
+   "en": "Whitespotted Pike"
+  },
+  "habitat": "river",
+  "region": "snowfall",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "stellar",
+  "price": [
+   174,
+   191,
+   226
+  ],
+  "size": "100-190",
+  "sources": 1
+ },
+ {
+  "id": "fish-blackspotted-pike",
+  "names": {
+   "en": "Blackspotted Pike"
+  },
+  "habitat": "river",
+  "region": "snowfall",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "stellar",
+  "price": [
+   191,
+   210,
+   248
+  ],
+  "size": "100-190",
+  "sources": 1
+ },
+ {
+  "id": "fish-silver-pacu",
+  "names": {
+   "en": "Silver Pacu"
+  },
+  "habitat": "river",
+  "region": "taffeh",
+  "time": "day",
+  "weather": "any",
+  "seasons": [
+   "winter",
+   "spring"
+  ],
+  "rarity": "rare",
+  "price": [
+   36
+  ],
+  "size": "8-16",
+  "sources": 2
+ },
+ {
+  "id": "fish-gold-leopard-dojo-loach",
+  "names": {
+   "en": "Gold Leopard Dojo Loach"
+  },
+  "habitat": "river",
+  "region": "hexia",
+  "time": "night",
+  "weather": "any",
+  "seasons": [
+   "winter",
+   "spring"
+  ],
+  "rarity": "rare",
+  "price": [
+   39,
+   43,
+   51
+  ],
+  "size": "20-40",
+  "sources": 2
+ },
+ {
+  "id": "fish-spaghetti-eel",
+  "names": {
+   "en": "Spaghetti Eel"
+  },
+  "habitat": "river",
+  "region": "islet",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "stellar",
+  "price": null,
+  "size": "42-84",
+  "sources": 2
+ },
+ {
+  "id": "fish-sweetfish",
+  "names": {
+   "en": "Sweetfish"
+  },
+  "habitat": "river",
+  "region": "all",
+  "time": "any",
+  "weather": "any",
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "rarity": "common",
+  "price": [
+   16,
+   18,
+   21
+  ],
+  "size": "12-24",
+  "sources": 2
+ },
+ {
+  "id": "fish-mint-tetra",
+  "names": {
+   "en": "Mint Tetra"
+  },
+  "habitat": "river",
+  "region": "snowfall",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "rare",
+  "price": [
+   45,
+   50,
+   58
+  ],
+  "size": "1.5-2.5",
+  "sources": 1
+ },
+ {
+  "id": "fish-burtons-mouthbrooder",
+  "names": {
+   "en": "Burton's Mouthbrooder"
+  },
+  "habitat": "river",
+  "region": "snowfall",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "rare",
+  "price": [
+   37,
+   41,
+   48
+  ],
+  "size": "16-32",
+  "sources": 1
+ },
+ {
+  "id": "fish-lyretail-killifish",
+  "names": {
+   "en": "Lyretail Killifish"
+  },
+  "habitat": "river",
+  "region": "snowfall",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "rare",
+  "price": [
+   35,
+   39,
+   45
+  ],
+  "size": "4-8",
+  "sources": 1
+ },
+ {
+  "id": "fish-redfin-pickerel",
+  "names": {
+   "en": "Redfin Pickerel"
+  },
+  "habitat": "river",
+  "region": "snowfall",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "rare",
+  "price": [
+   42,
+   46,
+   55
+  ],
+  "size": "12-24",
+  "sources": 1
+ },
+ {
+  "id": "fish-shiro-utsuri-koi",
+  "names": {
+   "en": "Shiro Utsuri Koi"
+  },
+  "habitat": "river",
+  "region": "snowfall",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "rare",
+  "price": [
+   37,
+   41,
+   48
+  ],
+  "size": "36-72",
+  "sources": 1
+ },
+ {
+  "id": "fish-argus-snakehead",
+  "names": {
+   "en": "Argus Snakehead"
+  },
+  "habitat": "river",
+  "region": "snowfall",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "rare",
+  "price": [
+   40,
+   44,
+   52
+  ],
+  "size": "30-60",
+  "sources": 1
+ },
+ {
+  "id": "fish-target-puffer",
+  "names": {
+   "en": "Target Puffer"
+  },
+  "habitat": "river",
+  "region": "all",
+  "time": "day",
+  "weather": "any",
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "rarity": "rare",
+  "price": [
+   37,
+   41,
+   48
+  ],
+  "size": "8-16",
+  "sources": 2
+ },
+ {
+  "id": "fish-golden-puffer",
+  "names": {
+   "en": "Golden Puffer"
+  },
+  "habitat": "river",
+  "region": "all",
+  "time": "any",
+  "weather": "any",
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "rarity": "rare",
+  "price": [
+   37,
+   41,
+   48
+  ],
+  "size": "6-10",
+  "sources": 2
+ },
+ {
+  "id": "fish-neon-tetra",
+  "names": {
+   "en": "Neon Tetra"
+  },
+  "habitat": "river",
+  "region": "taffeh",
+  "time": "any",
+  "weather": "any",
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "rarity": "rare",
+  "price": [
+   37,
+   41,
+   48
+  ],
+  "size": "1.5-2.5",
+  "sources": 2
+ },
+ {
+  "id": "fish-rainbow-trout",
+  "names": {
+   "en": "Rainbow Trout"
+  },
+  "habitat": "mountain-lake",
+  "region": "all",
+  "time": "day",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "rare",
+  "price": [
+   38,
+   42,
+   49
+  ],
+  "size": "36-72",
+  "sources": 2
+ },
+ {
+  "id": "fish-golden-rainbow-trout",
+  "names": {
+   "en": "Golden Rainbow Trout"
+  },
+  "habitat": "mountain-lake",
+  "region": "all",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "stellar",
+  "price": [
+   180,
+   198,
+   234
+  ],
+  "size": "36-72",
+  "sources": 2
+ },
+ {
+  "id": "fish-speckled-peacock-bass",
+  "names": {
+   "en": "Speckled Peacock Bass"
+  },
+  "habitat": "mountain-lake",
+  "region": "islet",
+  "zone": "T31",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "rare",
+  "price": [
+   37,
+   41,
+   48
+  ],
+  "size": "36-72",
+  "sources": 2
+ },
+ {
+  "id": "fish-blue-neon-cichlid",
+  "names": {
+   "en": "Blue Neon Cichlid"
+  },
+  "habitat": "mountain-lake",
+  "region": "islet",
+  "zone": "T31",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "stellar",
+  "price": [
+   141,
+   155,
+   183
+  ],
+  "size": "3-5",
+  "sources": 2,
+  "conflict": "habitat: Mountain Lake / Lowland Lake"
+ },
+ {
+  "id": "fish-red-spotted-loach",
+  "names": {
+   "en": "Red-Spotted Loach"
+  },
+  "habitat": "mountain-lake",
+  "region": "all",
+  "time": "night",
+  "weather": "rain",
+  "seasons": [],
+  "rarity": "rare",
+  "price": [
+   36,
+   40,
+   47
+  ],
+  "size": "20-40",
+  "sources": 2
+ },
+ {
+  "id": "fish-yellow-dappled-koi",
+  "names": {
+   "en": "Yellow Dappled Koi"
+  },
+  "habitat": "mountain-lake",
+  "region": "all",
+  "time": "any",
+  "weather": "rain",
+  "seasons": [],
+  "rarity": "rare",
+  "price": [
+   34,
+   37,
+   44
+  ],
+  "size": "36-72",
+  "sources": 2
+ },
+ {
+  "id": "fish-alligator-gar",
+  "names": {
+   "en": "Alligator Gar"
+  },
+  "habitat": "mountain-lake",
+  "region": "all",
+  "time": "any",
+  "weather": "any",
+  "seasons": [
+   "winter"
+  ],
+  "rarity": "stellar",
+  "price": [
+   152,
+   167,
+   198
+  ],
+  "size": "100-190",
+  "sources": 2
+ },
+ {
+  "id": "fish-obscure-pufferfish",
+  "names": {
+   "en": "Obscure Pufferfish"
+  },
+  "habitat": "mountain-lake",
+  "region": "all",
+  "time": "any",
+  "weather": "any",
+  "seasons": [
+   "winter"
+  ],
+  "rarity": "common",
+  "price": null,
+  "size": "16-32",
+  "sources": 2
+ },
+ {
+  "id": "fish-rainbow-shiner",
+  "names": {
+   "en": "Rainbow Shiner"
+  },
+  "habitat": "mountain-lake",
+  "region": "all",
+  "time": "any",
+  "weather": "any",
+  "seasons": [
+   "winter"
+  ],
+  "rarity": "rare",
+  "price": [
+   40
+  ],
+  "size": "1.5-2.5",
+  "sources": 2
+ },
+ {
+  "id": "fish-sharpbelly",
+  "names": {
+   "en": "Sharpbelly"
+  },
+  "habitat": "mountain-lake",
+  "region": "all",
+  "time": "any",
+  "weather": "any",
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "rarity": "common",
+  "price": [
+   16,
+   18,
+   21
+  ],
+  "size": "3-5",
+  "sources": 2
+ },
+ {
+  "id": "fish-taimen",
+  "names": {
+   "en": "Taimen"
+  },
+  "habitat": "mountain-lake",
+  "region": "hexia",
+  "time": "any",
+  "weather": "any",
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "rarity": "stellar",
+  "price": [
+   220,
+   242,
+   286
+  ],
+  "size": "100-190",
+  "sources": 2
+ },
+ {
+  "id": "fish-obscure-snakehead",
+  "names": {
+   "en": "Obscure Snakehead"
+  },
+  "habitat": "mountain-lake",
+  "region": "taffeh",
+  "time": "any",
+  "weather": "any",
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "rarity": "stellar",
+  "price": [
+   180,
+   198,
+   234
+  ],
+  "size": "30-60",
+  "sources": 2
+ },
+ {
+  "id": "fish-calico-koi",
+  "names": {
+   "en": "Calico Koi"
+  },
+  "habitat": "lowland-lake",
+  "region": "islet",
+  "zone": "H83",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "rare",
+  "price": [
+   35,
+   39,
+   45
+  ],
+  "size": "36-72",
+  "sources": 2
+ },
+ {
+  "id": "fish-red-line-torpedo-barb",
+  "names": {
+   "en": "Red-Line Torpedo Barb"
+  },
+  "habitat": "lowland-lake",
+  "region": "hexia",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "rare",
+  "price": [
+   43,
+   47,
+   56
+  ],
+  "size": "1.5-2.5",
+  "sources": 2
+ },
+ {
+  "id": "fish-rice-fish",
+  "names": {
+   "en": "Rice Fish"
+  },
+  "habitat": "lowland-lake",
+  "region": "all",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "rare",
+  "price": [
+   38,
+   42,
+   49
+  ],
+  "size": "1.5-2.5",
+  "sources": 2
+ },
+ {
+  "id": "fish-white-cloud-minnow",
+  "names": {
+   "en": "White Cloud Minnow"
+  },
+  "habitat": "lowland-lake",
+  "region": "hexia",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "rare",
+  "price": [
+   31,
+   34,
+   40
+  ],
+  "size": "1.5-2.5",
+  "sources": 2
+ },
+ {
+  "id": "fish-golden-wonder-killifish",
+  "names": {
+   "en": "Golden Wonder Killifish"
+  },
+  "habitat": "lowland-lake",
+  "region": "islet",
+  "zone": "H83",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "rare",
+  "price": [
+   39,
+   43,
+   51
+  ],
+  "size": "1.5-2.5",
+  "sources": 2
+ },
+ {
+  "id": "fish-giant-snakehead",
+  "names": {
+   "en": "Giant Snakehead"
+  },
+  "habitat": "lowland-lake",
+  "region": "islet",
+  "zone": "H83",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "stellar",
+  "price": [
+   167,
+   184,
+   217
+  ],
+  "size": "100-190",
+  "sources": 2
+ },
+ {
+  "id": "fish-oscar",
+  "names": {
+   "en": "Oscar"
+  },
+  "habitat": "lowland-lake",
+  "region": "taffeh",
+  "time": "day",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "rare",
+  "price": [
+   40,
+   44,
+   52
+  ],
+  "size": "20-40",
+  "sources": 2
+ },
+ {
+  "id": "fish-blackfin-pearlfish",
+  "names": {
+   "en": "Blackfin Pearlfish"
+  },
+  "habitat": "lowland-lake",
+  "region": "islet",
+  "zone": "T31",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "rare",
+  "price": [
+   33,
+   36,
+   43
+  ],
+  "size": "3-5",
+  "sources": 2
+ },
+ {
+  "id": "fish-ropefish",
+  "names": {
+   "en": "Ropefish"
+  },
+  "habitat": "lowland-lake",
+  "region": "islet",
+  "zone": "T31",
+  "time": "night",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "stellar",
+  "price": [
+   173,
+   190,
+   225
+  ],
+  "size": "20-40",
+  "sources": 2
+ },
+ {
+  "id": "fish-kaluga",
+  "names": {
+   "en": "Kaluga"
+  },
+  "habitat": "lowland-lake",
+  "region": "hexia",
+  "time": "any",
+  "weather": "any",
+  "seasons": [
+   "winter",
+   "spring"
+  ],
+  "rarity": "stellar",
+  "price": null,
+  "size": "100-190",
+  "sources": 2
+ },
+ {
+  "id": "fish-fire-eel",
+  "names": {
+   "en": "Fire Eel"
+  },
+  "habitat": "lowland-lake",
+  "region": "all",
+  "time": "night",
+  "weather": "any",
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "rarity": "rare",
+  "price": [
+   35,
+   39,
+   45
+  ],
+  "size": "42-84",
+  "sources": 2
+ },
+ {
+  "id": "fish-rose-danio",
+  "names": {
+   "en": "Rose Danio"
+  },
+  "habitat": "lowland-lake",
+  "region": "hexia",
+  "time": "any",
+  "weather": "any",
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "rarity": "rare",
+  "price": [
+   37,
+   41,
+   48
+  ],
+  "size": "1.5-2.5",
+  "sources": 2
+ },
+ {
+  "id": "fish-redmoon-snakehead",
+  "names": {
+   "en": "Redmoon Snakehead"
+  },
+  "habitat": "waterfall",
+  "region": "all",
+  "time": "night",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "stellar",
+  "price": [
+   180,
+   198,
+   234
+  ],
+  "size": "30-60",
+  "sources": 2
+ },
+ {
+  "id": "fish-eel-loach",
+  "names": {
+   "en": "Eel Loach"
+  },
+  "habitat": "waterfall",
+  "region": "all",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "common",
+  "price": [
+   16,
+   18,
+   21
+  ],
+  "size": "3-5",
+  "sources": 2
+ },
+ {
+  "id": "fish-cherry-salmon",
+  "names": {
+   "en": "Cherry Salmon"
+  },
+  "habitat": "waterfall",
+  "region": "all",
+  "time": "any",
+  "weather": "any",
+  "seasons": [
+   "winter"
+  ],
+  "rarity": "rare",
+  "price": null,
+  "size": "36-72",
+  "sources": 2
+ },
+ {
+  "id": "fish-river-trout",
+  "names": {
+   "en": "River Trout"
+  },
+  "habitat": "waterfall",
+  "region": "all",
+  "time": "any",
+  "weather": "any",
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "rarity": "stellar",
+  "price": [
+   170,
+   187,
+   221
+  ],
+  "size": "36-72",
+  "sources": 2
+ }
+]

@@ -1,0 +1,42 @@
+{
+ "resetHour": 6,
+ "servers": [
+  {
+   "id": "asia",
+   "utc": 8
+  },
+  {
+   "id": "america",
+   "utc": -5
+  },
+  {
+   "id": "europe",
+   "utc": 1
+  },
+  {
+   "id": "tw",
+   "utc": 8
+  }
+ ],
+ "dayStart": 6,
+ "nightStart": 18,
+ "bond": {
+  "max": 8,
+  "unlocks": {
+   "3": "movein",
+   "4": "photo",
+   "5": "outfit",
+   "6": "decor",
+   "7": "hangout",
+   "8": "title"
+  },
+  "giftsPerDay": 1,
+  "chatsPerDay": 1
+ },
+ "regions": [
+  "hexia",
+  "taffeh",
+  "norvan",
+  "pashah"
+ ]
+}

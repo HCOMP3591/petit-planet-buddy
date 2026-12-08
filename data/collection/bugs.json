@@ -1,0 +1,1776 @@
+[
+ {
+  "id": "bug-stinky-giant-mountain-ant",
+  "names": {
+   "en": "Stinky Giant Mountain Ant"
+  },
+  "spot": "air",
+  "region": "all",
+  "time": "any",
+  "weather": "any",
+  "seasons": [
+   "winter",
+   "spring"
+  ],
+  "rarity": "stellar",
+  "price": [
+   199,
+   259
+  ],
+  "sources": 2,
+  "conflict": "season: winter+spring / winter"
+ },
+ {
+  "id": "bug-orchid-mantis",
+  "names": {
+   "en": "Orchid Mantis",
+   "ko": "난초사마귀"
+  },
+  "spot": "flowers",
+  "region": "hexia",
+  "time": "any",
+  "weather": "any",
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "rarity": "stellar",
+  "price": [
+   194,
+   252
+  ],
+  "sources": 2
+ },
+ {
+  "id": "bug-rosalia-longhorn-beetle",
+  "names": {
+   "en": "Rosalia Longhorn Beetle"
+  },
+  "spot": "trunks",
+  "region": "all",
+  "time": "any",
+  "weather": "snow",
+  "seasons": [
+   "winter"
+  ],
+  "rarity": "stellar",
+  "price": [
+   194,
+   252
+  ],
+  "sources": 2
+ },
+ {
+  "id": "bug-helena-morpho",
+  "names": {
+   "en": "Helena Morpho"
+  },
+  "spot": "air",
+  "region": "taffeh",
+  "time": "any",
+  "weather": "any",
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "rarity": "stellar",
+  "price": [
+   185,
+   240
+  ],
+  "sources": 2
+ },
+ {
+  "id": "bug-guava-skipper",
+  "names": {
+   "en": "Guava Skipper"
+  },
+  "spot": "grass",
+  "region": "taffeh",
+  "time": "any",
+  "weather": "any",
+  "seasons": [
+   "winter"
+  ],
+  "rarity": "stellar",
+  "price": [
+   184,
+   239
+  ],
+  "sources": 2,
+  "unconfirmed": true
+ },
+ {
+  "id": "bug-leopard-gecko",
+  "names": {
+   "en": "Leopard Gecko"
+  },
+  "spot": "grass",
+  "region": "all",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "stellar",
+  "price": [
+   182,
+   237
+  ],
+  "sources": 2
+ },
+ {
+  "id": "bug-aurora-swallowtail",
+  "names": {
+   "en": "Aurora Swallowtail"
+  },
+  "spot": "air",
+  "region": "hexia",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "stellar",
+  "price": [
+   180,
+   234
+  ],
+  "sources": 2
+ },
+ {
+  "id": "bug-blizzard-leopard-gecko",
+  "names": {
+   "en": "Blizzard Leopard Gecko"
+  },
+  "spot": "cliffs",
+  "region": "snowfall",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "stellar",
+  "price": [
+   180,
+   234
+  ],
+  "sources": 1,
+  "unconfirmed": true
+ },
+ {
+  "id": "bug-empress-butterfly",
+  "names": {
+   "en": "Empress Butterfly"
+  },
+  "spot": "air",
+  "region": "islet",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "stellar",
+  "price": [
+   180,
+   234
+  ],
+  "sources": 2
+ },
+ {
+  "id": "bug-great-purple-hairstreak",
+  "names": {
+   "en": "Great Purple Hairstreak"
+  },
+  "spot": "air",
+  "region": "snowfall",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "stellar",
+  "price": [
+   180,
+   234
+  ],
+  "sources": 1,
+  "unconfirmed": true
+ },
+ {
+  "id": "bug-metallic-comb-clawed-beetle",
+  "names": {
+   "en": "Metallic Comb-Clawed Beetle"
+  },
+  "spot": "grass",
+  "region": "all",
+  "time": "any",
+  "weather": "any",
+  "seasons": [
+   "winter"
+  ],
+  "rarity": "stellar",
+  "price": [
+   180,
+   234
+  ],
+  "sources": 2
+ },
+ {
+  "id": "bug-forest-caterpillar-hunter",
+  "names": {
+   "en": "Forest Caterpillar Hunter"
+  },
+  "spot": "grass",
+  "region": "all",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "stellar",
+  "price": [
+   178,
+   231
+  ],
+  "sources": 2
+ },
+ {
+  "id": "bug-savagei-stag-beetle",
+  "names": {
+   "en": "Savagei Stag Beetle"
+  },
+  "spot": "air",
+  "region": "taffeh",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "stellar",
+  "price": [
+   169,
+   220
+  ],
+  "sources": 2,
+  "unconfirmed": true
+ },
+ {
+  "id": "bug-owl-butterfly",
+  "names": {
+   "en": "Owl Butterfly"
+  },
+  "spot": "air",
+  "region": "islet",
+  "time": "night",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "stellar",
+  "price": [
+   164,
+   213
+  ],
+  "sources": 2
+ },
+ {
+  "id": "bug-hummingbird-hawkmoth",
+  "names": {
+   "en": "Hummingbird Hawkmoth"
+  },
+  "spot": "air",
+  "region": "hexia",
+  "time": "day",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "stellar",
+  "price": [
+   159,
+   207
+  ],
+  "sources": 2,
+  "unconfirmed": true
+ },
+ {
+  "id": "bug-candy-red-pill-millipede",
+  "names": {
+   "en": "Candy Red Pill Millipede"
+  },
+  "spot": "rocks",
+  "region": "all",
+  "time": "any",
+  "weather": "any",
+  "seasons": [
+   "winter",
+   "spring"
+  ],
+  "rarity": "stellar",
+  "price": [
+   157,
+   204
+  ],
+  "sources": 2,
+  "conflict": "season: winter+spring / winter"
+ },
+ {
+  "id": "bug-moon-moth",
+  "names": {
+   "en": "Moon Moth"
+  },
+  "spot": "trunks",
+  "region": "all",
+  "time": "night",
+  "weather": "any",
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "rarity": "stellar",
+  "price": [
+   153,
+   199
+  ],
+  "sources": 2
+ },
+ {
+  "id": "bug-veil-hook-moth",
+  "names": {
+   "en": "Veil Hook Moth"
+  },
+  "spot": "trunks",
+  "region": "all",
+  "time": "night",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "stellar",
+  "price": [
+   146,
+   190
+  ],
+  "sources": 2
+ },
+ {
+  "id": "bug-jade-baron",
+  "names": {
+   "en": "Jade Baron"
+  },
+  "spot": "air",
+  "region": "all",
+  "time": "day",
+  "weather": "any",
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "rarity": "stellar",
+  "price": [
+   133,
+   173
+  ],
+  "sources": 2
+ },
+ {
+  "id": "bug-constable-butterfly",
+  "names": {
+   "en": "Constable Butterfly"
+  },
+  "spot": "air",
+  "region": "all",
+  "time": "any",
+  "weather": "any",
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "rarity": "stellar",
+  "price": [
+   122,
+   159
+  ],
+  "sources": 2
+ },
+ {
+  "id": "bug-coffee-clearwing-moth",
+  "names": {
+   "en": "Coffee Clearwing Moth"
+  },
+  "spot": "flowers",
+  "region": "all",
+  "time": "day",
+  "weather": "any",
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "rarity": "rare",
+  "price": [
+   45,
+   58
+  ],
+  "sources": 2
+ },
+ {
+  "id": "bug-red-false-acraea",
+  "names": {
+   "en": "Red False Acraea"
+  },
+  "spot": "air",
+  "region": "islet",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "rare",
+  "price": [
+   45,
+   58
+  ],
+  "sources": 2
+ },
+ {
+  "id": "bug-goliath-beetle",
+  "names": {
+   "en": "Goliath Beetle"
+  },
+  "spot": "trunks",
+  "region": "islet",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "rare",
+  "price": [
+   44,
+   57
+  ],
+  "sources": 2
+ },
+ {
+  "id": "bug-butterfly-dragonfly",
+  "names": {
+   "en": "Butterfly Dragonfly"
+  },
+  "spot": "river",
+  "region": "hexia",
+  "time": "any",
+  "weather": "any",
+  "seasons": [
+   "winter",
+   "spring"
+  ],
+  "rarity": "rare",
+  "price": [
+   42,
+   55
+  ],
+  "sources": 2,
+  "conflict": "season: winter+spring / winter"
+ },
+ {
+  "id": "bug-green-flat-horned-leaf-beetle",
+  "names": {
+   "en": "Green Flat-Horned Leaf Beetle"
+  },
+  "spot": "trunks",
+  "region": "islet",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "rare",
+  "price": [
+   42,
+   55
+  ],
+  "sources": 2
+ },
+ {
+  "id": "bug-snowy-window-firefly",
+  "names": {
+   "en": "Snowy Window Firefly"
+  },
+  "spot": "air",
+  "region": "all",
+  "time": "any",
+  "weather": "snow",
+  "seasons": [
+   "winter"
+  ],
+  "rarity": "rare",
+  "price": [
+   42,
+   55
+  ],
+  "sources": 2
+ },
+ {
+  "id": "bug-common-flangetail",
+  "names": {
+   "en": "Common Flangetail"
+  },
+  "spot": "air",
+  "region": "islet",
+  "time": "any",
+  "weather": "rain",
+  "seasons": [],
+  "rarity": "rare",
+  "price": [
+   41,
+   53
+  ],
+  "sources": 2,
+  "unconfirmed": true
+ },
+ {
+  "id": "bug-yeti-isopod",
+  "names": {
+   "en": "Yeti Isopod"
+  },
+  "spot": "rocks",
+  "region": "all",
+  "time": "any",
+  "weather": "snow",
+  "seasons": [
+   "winter"
+  ],
+  "rarity": "rare",
+  "price": [
+   41,
+   53
+  ],
+  "sources": 2
+ },
+ {
+  "id": "bug-milu-stag-beetle",
+  "names": {
+   "en": "Milu Stag Beetle"
+  },
+  "spot": "trunks",
+  "region": "all",
+  "time": "any",
+  "weather": "any",
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "rarity": "rare",
+  "price": [
+   40,
+   52
+  ],
+  "sources": 2
+ },
+ {
+  "id": "bug-banded-skimmer",
+  "names": {
+   "en": "Banded Skimmer"
+  },
+  "spot": "river",
+  "region": "all",
+  "time": "day",
+  "weather": "rain",
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "rarity": "rare",
+  "price": [
+   39,
+   51
+  ],
+  "sources": 2
+ },
+ {
+  "id": "bug-bumblebee",
+  "names": {
+   "en": "Bumblebee"
+  },
+  "spot": "flowers",
+  "region": "all",
+  "time": "day",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "rare",
+  "price": [
+   38,
+   49
+  ],
+  "sources": 2
+ },
+ {
+  "id": "bug-giant-flower-beetle",
+  "names": {
+   "en": "Giant Flower Beetle"
+  },
+  "spot": "air",
+  "region": "islet",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "rare",
+  "price": [
+   38,
+   49
+  ],
+  "sources": 2,
+  "unconfirmed": true
+ },
+ {
+  "id": "bug-metallic-wood-boring-beetle",
+  "names": {
+   "en": "Metallic Wood-Boring Beetle"
+  },
+  "spot": "trunks",
+  "region": "islet",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "rare",
+  "price": [
+   38,
+   49
+  ],
+  "sources": 2
+ },
+ {
+  "id": "bug-spotless-ladybug",
+  "names": {
+   "en": "Spotless Ladybug"
+  },
+  "spot": "shrubs",
+  "region": "snowfall",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "rare",
+  "price": [
+   38,
+   49
+  ],
+  "sources": 1,
+  "unconfirmed": true
+ },
+ {
+  "id": "bug-yellow-headed-yellowjacket",
+  "names": {
+   "en": "Yellow-Headed Yellowjacket"
+  },
+  "spot": "flowers",
+  "region": "all",
+  "time": "any",
+  "weather": "any",
+  "seasons": [
+   "winter"
+  ],
+  "rarity": "rare",
+  "price": [
+   38,
+   49
+  ],
+  "sources": 2
+ },
+ {
+  "id": "bug-azure-metallic-hedge-blue",
+  "names": {
+   "en": "Azure Metallic Hedge Blue"
+  },
+  "spot": "air",
+  "region": "all",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "rare",
+  "price": [
+   37,
+   48
+  ],
+  "sources": 2
+ },
+ {
+  "id": "bug-blue-riverdamselfly",
+  "names": {
+   "en": "Blue Riverdamselfly"
+  },
+  "spot": "air",
+  "region": "all",
+  "time": "night",
+  "weather": "rain",
+  "seasons": [],
+  "rarity": "rare",
+  "price": [
+   37,
+   48
+  ],
+  "sources": 2
+ },
+ {
+  "id": "bug-blushing-snail",
+  "names": {
+   "en": "Blushing Snail"
+  },
+  "spot": "flowers",
+  "region": "snowfall",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "rare",
+  "price": [
+   37,
+   48
+  ],
+  "sources": 1,
+  "unconfirmed": true
+ },
+ {
+  "id": "bug-bombardier-beetle",
+  "names": {
+   "en": "Bombardier Beetle"
+  },
+  "spot": "grass",
+  "region": "all",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "rare",
+  "price": [
+   37,
+   48
+  ],
+  "sources": 2
+ },
+ {
+  "id": "bug-common-mapwing",
+  "names": {
+   "en": "Common Mapwing"
+  },
+  "spot": "flowers",
+  "region": "islet",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "rare",
+  "price": [
+   37,
+   48
+  ],
+  "sources": 2,
+  "unconfirmed": true
+ },
+ {
+  "id": "bug-common-red-stag-beetle",
+  "names": {
+   "en": "Common Red Stag Beetle"
+  },
+  "spot": "air",
+  "region": "islet",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "rare",
+  "price": [
+   37,
+   48
+  ],
+  "sources": 2,
+  "unconfirmed": true
+ },
+ {
+  "id": "bug-ghostly-silkmoth",
+  "names": {
+   "en": "Ghostly Silkmoth"
+  },
+  "spot": "air",
+  "region": "islet",
+  "time": "night",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "rare",
+  "price": [
+   37,
+   48
+  ],
+  "sources": 2,
+  "unconfirmed": true
+ },
+ {
+  "id": "bug-gold-spotted-flower-chafer",
+  "names": {
+   "en": "Gold-Spotted Flower Chafer"
+  },
+  "spot": "trunks",
+  "region": "snowfall",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "rare",
+  "price": [
+   37,
+   48
+  ],
+  "sources": 1,
+  "unconfirmed": true
+ },
+ {
+  "id": "bug-green-tortoise-beetle",
+  "names": {
+   "en": "Green Tortoise Beetle"
+  },
+  "spot": "trunks",
+  "region": "all",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "rare",
+  "price": [
+   37,
+   48
+  ],
+  "sources": 2
+ },
+ {
+  "id": "bug-jupiter-isopod",
+  "names": {
+   "en": "Jupiter Isopod"
+  },
+  "spot": "rocks",
+  "region": "all",
+  "time": "any",
+  "weather": "any",
+  "seasons": [
+   "winter",
+   "spring"
+  ],
+  "rarity": "rare",
+  "price": [
+   37,
+   48
+  ],
+  "sources": 2,
+  "conflict": "season: winter+spring / winter"
+ },
+ {
+  "id": "bug-odorous-house-ant",
+  "names": {
+   "en": "Odorous House Ant"
+  },
+  "spot": "grass",
+  "region": "all",
+  "time": "any",
+  "weather": "any",
+  "seasons": [
+   "winter"
+  ],
+  "rarity": "rare",
+  "price": [
+   37,
+   48
+  ],
+  "sources": 2
+ },
+ {
+  "id": "bug-satin-moth",
+  "names": {
+   "en": "Satin Moth"
+  },
+  "spot": "trunks",
+  "region": "all",
+  "time": "any",
+  "weather": "any",
+  "seasons": [
+   "winter"
+  ],
+  "rarity": "rare",
+  "price": [
+   37,
+   48
+  ],
+  "sources": 2
+ },
+ {
+  "id": "bug-spider-wasp",
+  "names": {
+   "en": "Spider Wasp"
+  },
+  "spot": "air",
+  "region": "all",
+  "time": "any",
+  "weather": "any",
+  "seasons": [
+   "winter"
+  ],
+  "rarity": "rare",
+  "price": [
+   37,
+   48
+  ],
+  "sources": 2
+ },
+ {
+  "id": "bug-green-banded-urania",
+  "names": {
+   "en": "Green-Banded Urania"
+  },
+  "spot": "flowers",
+  "region": "taffeh",
+  "time": "day",
+  "weather": "any",
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "rarity": "rare",
+  "price": [
+   36,
+   47
+  ],
+  "sources": 2
+ },
+ {
+  "id": "bug-honey-bee",
+  "names": {
+   "en": "Honey Bee",
+   "ko": "꿀벌"
+  },
+  "spot": "flowers",
+  "region": "all",
+  "time": "day",
+  "weather": "any",
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "rarity": "rare",
+  "price": [
+   36,
+   47
+  ],
+  "sources": 2
+ },
+ {
+  "id": "bug-kabuto-beetle",
+  "names": {
+   "en": "Kabuto Beetle",
+   "ko": "장수풍뎅이"
+  },
+  "spot": "trunks",
+  "region": "all",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "rare",
+  "price": [
+   36,
+   47
+  ],
+  "sources": 2
+ },
+ {
+  "id": "bug-rimmed-window-firefly",
+  "names": {
+   "en": "Rimmed Window Firefly"
+  },
+  "spot": "trunks",
+  "region": "all",
+  "time": "night",
+  "weather": "any",
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "rarity": "rare",
+  "price": [
+   36,
+   47
+  ],
+  "sources": 2
+ },
+ {
+  "id": "bug-blue-dasher",
+  "names": {
+   "en": "Blue Dasher"
+  },
+  "spot": "river",
+  "region": "snowfall",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "rare",
+  "price": [
+   36,
+   46
+  ],
+  "sources": 1,
+  "unconfirmed": true
+ },
+ {
+  "id": "bug-common-bluebottle",
+  "names": {
+   "en": "Common Bluebottle"
+  },
+  "spot": "air",
+  "region": "all",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "rare",
+  "price": [
+   35,
+   45
+  ],
+  "sources": 2
+ },
+ {
+  "id": "bug-corrugated-leaf-beetle",
+  "names": {
+   "en": "Corrugated Leaf Beetle"
+  },
+  "spot": "shrubs",
+  "region": "all",
+  "time": "any",
+  "weather": "any",
+  "seasons": [
+   "winter",
+   "spring"
+  ],
+  "rarity": "rare",
+  "price": [
+   35,
+   45
+  ],
+  "sources": 2,
+  "conflict": "season: winter+spring / winter"
+ },
+ {
+  "id": "bug-golden-emperor-moth",
+  "names": {
+   "en": "Golden Emperor Moth"
+  },
+  "spot": "air",
+  "region": "snowfall",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "rare",
+  "price": [
+   35,
+   45
+  ],
+  "sources": 1,
+  "unconfirmed": true
+ },
+ {
+  "id": "bug-jewel-beetle",
+  "names": {
+   "en": "Jewel Beetle"
+  },
+  "spot": "trunks",
+  "region": "all",
+  "time": "any",
+  "weather": "any",
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "rarity": "rare",
+  "price": [
+   35,
+   45
+  ],
+  "sources": 2
+ },
+ {
+  "id": "bug-squeaking-silkmoth",
+  "names": {
+   "en": "Squeaking Silkmoth"
+  },
+  "spot": "air",
+  "region": "hexia",
+  "time": "any",
+  "weather": "any",
+  "seasons": [
+   "winter"
+  ],
+  "rarity": "rare",
+  "price": [
+   35,
+   45
+  ],
+  "sources": 2,
+  "unconfirmed": true
+ },
+ {
+  "id": "bug-oleander-hawk-moth",
+  "names": {
+   "en": "Oleander Hawk Moth"
+  },
+  "spot": "trunks",
+  "region": "all",
+  "time": "night",
+  "weather": "any",
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "rarity": "rare",
+  "price": [
+   34,
+   44
+  ],
+  "sources": 2
+ },
+ {
+  "id": "bug-clown-isopod",
+  "names": {
+   "en": "Clown Isopod"
+  },
+  "spot": "rocks",
+  "region": "all",
+  "time": "any",
+  "weather": "any",
+  "seasons": [
+   "winter"
+  ],
+  "rarity": "rare",
+  "price": [
+   33,
+   43
+  ],
+  "sources": 2
+ },
+ {
+  "id": "bug-crimson-marsh-glider",
+  "names": {
+   "en": "Crimson Marsh Glider",
+   "ko": "진홍날개잠자리"
+  },
+  "spot": "river",
+  "region": "islet",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "rare",
+  "price": [
+   33,
+   43
+  ],
+  "sources": 2
+ },
+ {
+  "id": "bug-elephant-hawk-moth",
+  "names": {
+   "en": "Elephant Hawk Moth"
+  },
+  "spot": "trunks",
+  "region": "all",
+  "time": "night",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "rare",
+  "price": [
+   33,
+   43
+  ],
+  "sources": 2
+ },
+ {
+  "id": "bug-five-bar-swordtail",
+  "names": {
+   "en": "Five-Bar Swordtail"
+  },
+  "spot": "air",
+  "region": "all",
+  "time": "any",
+  "weather": "any",
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "rarity": "rare",
+  "price": [
+   33,
+   43
+  ],
+  "sources": 2
+ },
+ {
+  "id": "bug-sunset-moth",
+  "names": {
+   "en": "Sunset Moth"
+  },
+  "spot": "flowers",
+  "region": "taffeh",
+  "time": "day",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "rare",
+  "price": [
+   32,
+   42
+  ],
+  "sources": 2
+ },
+ {
+  "id": "bug-army-ant",
+  "names": {
+   "en": "Army Ant"
+  },
+  "spot": "grass",
+  "region": "snowfall",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "rare",
+  "price": [
+   32,
+   41
+  ],
+  "sources": 1,
+  "unconfirmed": true
+ },
+ {
+  "id": "bug-white-scarab-beetle",
+  "names": {
+   "en": "White Scarab Beetle"
+  },
+  "spot": "shrubs",
+  "region": "snowfall",
+  "time": "any",
+  "weather": "any",
+  "seasons": [
+   "summer"
+  ],
+  "rarity": "common",
+  "price": [
+   20,
+   26
+  ],
+  "sources": 1,
+  "unconfirmed": true
+ },
+ {
+  "id": "bug-black-chafer-beetle",
+  "names": {
+   "en": "Black Chafer Beetle"
+  },
+  "spot": "crops",
+  "region": "all",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "common",
+  "price": [
+   18,
+   23
+  ],
+  "sources": 2
+ },
+ {
+  "id": "bug-mantis",
+  "names": {
+   "en": "Mantis",
+   "ko": "사마귀"
+  },
+  "spot": "shrubs",
+  "region": "hexia",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "common",
+  "price": [
+   18,
+   23
+  ],
+  "sources": 2
+ },
+ {
+  "id": "bug-sixbar-swordtail",
+  "names": {
+   "en": "Sixbar Swordtail"
+  },
+  "spot": "air",
+  "region": "islet",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "common",
+  "price": [
+   18,
+   23
+  ],
+  "sources": 2
+ },
+ {
+  "id": "bug-cape-honey-bee",
+  "names": {
+   "en": "Cape Honey Bee"
+  },
+  "spot": "flowers",
+  "region": "islet",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "common",
+  "price": [
+   17,
+   22
+  ],
+  "sources": 2,
+  "unconfirmed": true
+ },
+ {
+  "id": "bug-small-tortoiseshell",
+  "names": {
+   "en": "Small Tortoiseshell"
+  },
+  "spot": "air",
+  "region": "hexia",
+  "time": "day",
+  "weather": "any",
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "rarity": "common",
+  "price": [
+   17,
+   22
+  ],
+  "sources": 2,
+  "unconfirmed": true
+ },
+ {
+  "id": "bug-common-tiger",
+  "names": {
+   "en": "Common Tiger",
+   "ko": "호랑얼룩나비"
+  },
+  "spot": "air",
+  "region": "all",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "common",
+  "price": [
+   16,
+   21
+  ],
+  "sources": 2
+ },
+ {
+  "id": "bug-common-yellow-swallowtail",
+  "names": {
+   "en": "Common Yellow Swallowtail"
+  },
+  "spot": "flowers",
+  "region": "all",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "common",
+  "price": [
+   16,
+   21
+  ],
+  "sources": 2
+ },
+ {
+  "id": "bug-crimson-tip",
+  "names": {
+   "en": "Crimson Tip"
+  },
+  "spot": "air",
+  "region": "all",
+  "time": "any",
+  "weather": "any",
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "rarity": "common",
+  "price": [
+   16,
+   21
+  ],
+  "sources": 2
+ },
+ {
+  "id": "bug-dark-bee",
+  "names": {
+   "en": "Dark Bee"
+  },
+  "spot": "flowers",
+  "region": "all",
+  "time": "any",
+  "weather": "any",
+  "seasons": [
+   "winter",
+   "spring"
+  ],
+  "rarity": "common",
+  "price": [
+   16,
+   21
+  ],
+  "sources": 2,
+  "conflict": "season: winter+spring / winter"
+ },
+ {
+  "id": "bug-dark-stag-beetle",
+  "names": {
+   "en": "Dark Stag Beetle"
+  },
+  "spot": "grass",
+  "region": "hexia",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "common",
+  "price": [
+   16,
+   21
+  ],
+  "sources": 2,
+  "unconfirmed": true
+ },
+ {
+  "id": "bug-dung-beetle",
+  "names": {
+   "en": "Dung Beetle"
+  },
+  "spot": "grass",
+  "region": "taffeh",
+  "time": "day",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "common",
+  "price": [
+   16,
+   21
+  ],
+  "sources": 2,
+  "unconfirmed": true
+ },
+ {
+  "id": "bug-firefly",
+  "names": {
+   "en": "Firefly"
+  },
+  "spot": "air",
+  "region": "all",
+  "time": "night",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "common",
+  "price": [
+   16,
+   21
+  ],
+  "sources": 2
+ },
+ {
+  "id": "bug-giant-helicopter-damselfly",
+  "names": {
+   "en": "Giant Helicopter Damselfly"
+  },
+  "spot": "air",
+  "region": "islet",
+  "time": "any",
+  "weather": "rain",
+  "seasons": [],
+  "rarity": "common",
+  "price": [
+   16,
+   21
+  ],
+  "sources": 2,
+  "unconfirmed": true
+ },
+ {
+  "id": "bug-honeypot-ant",
+  "names": {
+   "en": "Honeypot Ant"
+  },
+  "spot": "grass",
+  "region": "all",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "common",
+  "price": [
+   16,
+   21
+  ],
+  "sources": 2
+ },
+ {
+  "id": "bug-morgans-sphinx-moth",
+  "names": {
+   "en": "Morgan's Sphinx Moth"
+  },
+  "spot": "air",
+  "region": "taffeh",
+  "time": "any",
+  "weather": "any",
+  "seasons": [
+   "winter",
+   "spring"
+  ],
+  "rarity": "common",
+  "price": [
+   16,
+   21
+  ],
+  "sources": 2,
+  "unconfirmed": true,
+  "conflict": "season: winter+spring / winter"
+ },
+ {
+  "id": "bug-red-necked-longhorn-beetle",
+  "names": {
+   "en": "Red-Necked Longhorn Beetle"
+  },
+  "spot": "air",
+  "region": "all",
+  "time": "any",
+  "weather": "rain",
+  "seasons": [],
+  "rarity": "common",
+  "price": [
+   16,
+   21
+  ],
+  "sources": 2
+ },
+ {
+  "id": "bug-scarlet-skimmer",
+  "names": {
+   "en": "Scarlet Skimmer"
+  },
+  "spot": "river",
+  "region": "all",
+  "time": "any",
+  "weather": "any",
+  "seasons": [
+   "winter",
+   "spring"
+  ],
+  "rarity": "common",
+  "price": [
+   16,
+   21
+  ],
+  "sources": 2,
+  "conflict": "season: winter+spring / winter"
+ },
+ {
+  "id": "bug-six-spot-ground-beetle",
+  "names": {
+   "en": "Six-Spot Ground Beetle"
+  },
+  "spot": "grass",
+  "region": "taffeh",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "common",
+  "price": [
+   16,
+   21
+  ],
+  "sources": 2
+ },
+ {
+  "id": "bug-unicolored-scarab-beetle",
+  "names": {
+   "en": "Unicolored Scarab Beetle"
+  },
+  "spot": "trunks",
+  "region": "all",
+  "time": "any",
+  "weather": "any",
+  "seasons": [
+   "spring"
+  ],
+  "rarity": "common",
+  "price": [
+   16,
+   21
+  ],
+  "sources": 2
+ },
+ {
+  "id": "bug-wandering-glider",
+  "names": {
+   "en": "Wandering Glider"
+  },
+  "spot": "river",
+  "region": "all",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "common",
+  "price": [
+   16,
+   21
+  ],
+  "sources": 2
+ },
+ {
+  "id": "bug-ground-beetle",
+  "names": {
+   "en": "Ground Beetle",
+   "ko": "명주딱정벌레"
+  },
+  "spot": "grass",
+  "region": "all",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "common",
+  "price": [
+   15,
+   19
+  ],
+  "sources": 2
+ },
+ {
+  "id": "bug-harvester-ant",
+  "names": {
+   "en": "Harvester Ant"
+  },
+  "spot": "grass",
+  "region": "all",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "common",
+  "price": [
+   14,
+   18
+  ],
+  "sources": 2
+ },
+ {
+  "id": "bug-silk-moth",
+  "names": {
+   "en": "Silk Moth"
+  },
+  "spot": "trunks",
+  "region": "all",
+  "time": "night",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "common",
+  "price": [
+   14,
+   18
+  ],
+  "sources": 2
+ },
+ {
+  "id": "bug-giant-hornet",
+  "names": {
+   "en": "Giant Hornet"
+  },
+  "spot": "trunks",
+  "region": "snowfall",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "common",
+  "price": [
+   13,
+   17
+  ],
+  "sources": 1,
+  "unconfirmed": true
+ },
+ {
+  "id": "bug-redbase-jezebel",
+  "names": {
+   "en": "Redbase Jezebel"
+  },
+  "spot": "air",
+  "region": "islet",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "common",
+  "price": [
+   13,
+   17
+  ],
+  "sources": 2
+ },
+ {
+  "id": "bug-giant-land-snail",
+  "names": {
+   "en": "Giant Land Snail"
+  },
+  "spot": "rocks",
+  "region": "snowfall",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "common",
+  "price": [
+   13,
+   16
+  ],
+  "sources": 1,
+  "unconfirmed": true
+ },
+ {
+  "id": "bug-indigo-beetle",
+  "names": {
+   "en": "Indigo Beetle"
+  },
+  "spot": "trunks",
+  "region": "all",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "common",
+  "price": [
+   12,
+   16
+  ],
+  "sources": 2
+ },
+ {
+  "id": "bug-pale-grass-blue",
+  "names": {
+   "en": "Pale Grass Blue"
+  },
+  "spot": "air",
+  "region": "snowfall",
+  "time": "any",
+  "weather": "any",
+  "seasons": [],
+  "rarity": "common",
+  "price": [
+   12,
+   16
+  ],
+  "sources": 1,
+  "unconfirmed": true
+ },
+ {
+  "id": "bug-white-lipped-snail",
+  "names": {
+   "en": "White-Lipped Snail"
+  },
+  "spot": "grass",
+  "region": "all",
+  "time": "any",
+  "weather": "rain",
+  "seasons": [],
+  "rarity": "common",
+  "price": [
+   12,
+   16
+  ],
+  "sources": 2
+ },
+ {
+  "id": "bug-woolly-aphid",
+  "names": {
+   "en": "Woolly Aphid"
+  },
+  "spot": "air",
+  "region": "all",
+  "time": "any",
+  "weather": "snow",
+  "seasons": [
+   "winter"
+  ],
+  "rarity": "common",
+  "price": [
+   12,
+   16
+  ],
+  "sources": 2
+ }
+]
