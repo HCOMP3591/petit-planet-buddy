@@ -41,7 +41,9 @@ function createWindow() {
   win.webContents.on('will-navigate', (e) => e.preventDefault());
   win.setOpacity(store.get('opacity', 0.96));
   win.loadFile(path.join(__dirname, '..', 'renderer', 'index.html'));
-  win.once('ready-to-show', () => { win.show(); });
+  // Dev runs (screenshots, e2e) can render off-screen so nothing pops up on the desktop.
+  if (process.env.HB_OFFSCREEN) win.once('ready-to-show', () => { win.setSkipTaskbar(true); win.setAlwaysOnTop(false); win.setIgnoreMouseEvents(true); win.setOpacity(0); win.showInactive(); });
+  else win.once('ready-to-show', () => { win.show(); });
   win.webContents.on('did-finish-load', () => {
     if (SMOKE) setTimeout(() => app.exit(0), 500);
   });
